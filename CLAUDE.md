@@ -2,7 +2,7 @@
 
 \- 이 Unity 프로젝트만 확인하고 수정한다.
 
-\- unity command를 실행할 때는 항상 --project-path "D:/UnityProjects/MyGame" 를 붙인다.
+\- unity command를 실행할 때는 항상 --project-path "C:\\Unity\\ProjectA\_" 를 붙인다.
 
 \- Library, Temp, Logs 폴더는 직접 수정하지 않는다.
 
