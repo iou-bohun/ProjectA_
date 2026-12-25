@@ -1,0 +1,9 @@
+{
+    "name": "MakeItPop",
+    "rootNamespace": "MakeItPop",
+    "references": [
+        "UnityEngine.UI",
+        "Unity.InputSystem"
+    ],
+    "autoReferenced": true
+}

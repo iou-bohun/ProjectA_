@@ -1,0 +1,12 @@
+{
+    "name": "MakeItPop.Editor",
+    "rootNamespace": "MakeItPop.EditorTools",
+    "references": [
+        "MakeItPop",
+        "UnityEngine.UI",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ]
+}

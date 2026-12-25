@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2669fa703b706a846af21dfda24228c1, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: MakeItPop::MakeItPop.GameConfig
+  gridWidth: 20
+  gridHeight: 28
+  minItemSize: 2
+  freeCheckCount: 1
+  checkPenalty: 0.1
+  reactionDelay: 1.2
+  startMoney: 0
+  startReputation: 0
+  colors:
+  - id: black
+    label: "\uAC80\uC815"
+    color: {r: 0.16862746, g: 0.16862746, b: 0.16862746, a: 1}
+    countsAsColor: 1
+  - id: white
+    label: "\uD558\uC591"
+    color: {r: 1, g: 1, b: 1, a: 1}
+    countsAsColor: 1
+  - id: red
+    label: "\uBE68\uAC15"
+    color: {r: 0.8509804, g: 0.28235295, b: 0.23137255, a: 1}
+    countsAsColor: 1
+  - id: orange
+    label: "\uC8FC\uD669"
+    color: {r: 0.93333334, g: 0.5411765, b: 0.20784314, a: 1}
+    countsAsColor: 1
+  - id: yellow
+    label: "\uB178\uB791"
+    color: {r: 0.95686275, g: 0.8156863, b: 0.24705882, a: 1}
+    countsAsColor: 1
+  - id: green
+    label: "\uCD08\uB85D"
+    color: {r: 0.30980393, g: 0.6392157, b: 0.3529412, a: 1}
+    countsAsColor: 1
+  - id: blue
+    label: "\uD30C\uB791"
+    color: {r: 0.23921569, g: 0.47058824, b: 0.7882353, a: 1}
+    countsAsColor: 1
+  - id: purple
+    label: "\uBCF4\uB77C"
+    color: {r: 0.5411765, g: 0.3529412, b: 0.70980394, a: 1}
+    countsAsColor: 1
+  - id: gold
+    label: "\uAE08\uC0C9"
+    color: {r: 0.72156864, g: 0.5647059, b: 0.18431373, a: 1}
+    countsAsColor: 1
+  - id: brown
+    label: "\uAC08\uC0C9"
+    color: {r: 0.52156866, g: 0.3372549, b: 0.22745098, a: 1}
+    countsAsColor: 1
+  fonts:
+  - id: normal
+    label: "\uBCF4\uD1B5 \uAE00\uC528\uCCB4"
+    osFontNames:
+    - Malgun Gothic
+    - Arial
+    style: 0
+    weight: 2
+  - id: serif
+    label: "\uBA85\uC870 \uAE00\uC528\uCCB4"
+    osFontNames:
+    - Batang
+    - Malgun Gothic
+    style: 0
+    weight: 1
+  - id: heavy
+    label: "\uAD75\uC740 \uAE00\uC528\uCCB4"
+    osFontNames:
+    - Malgun Gothic
+    - Arial
+    style: 1
+    weight: 3
+  commissions:
+  - {fileID: 11400000, guid: 9e0c433bd71cfb044a69d859dc80ed9b, type: 2}
+  - {fileID: 11400000, guid: 0a23cbfbb251eff4ba7268b75a681881, type: 2}
+  - {fileID: 11400000, guid: 85aca91359505cb42abc8cae222ba544, type: 2}
+  upgrades:
+  - {fileID: 11400000, guid: 0d23a350b08708141848fa22ce40422d, type: 2}
+  - {fileID: 11400000, guid: 13e0685d6aa908c4e87fc15c963bbd3f, type: 2}
+  - {fileID: 11400000, guid: d76e602c6a261fd4ab55825daf751f71, type: 2}

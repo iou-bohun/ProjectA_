@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eca6219625ac42240a3481ca965ea57d, type: 3}
+  m_Name: Commission_02_Kang
+  m_EditorClassIdentifier: MakeItPop::MakeItPop.CommissionData
+  id: kang
+  clientName: "\uAC15\uADFC\uC721"
+  clientJob: "\uC6A9\uAE30\uC0AC \uD6C8\uB828\uC7A5 \uAD50\uAD00"
+  requestLine: "\uACE0\uAE09\uC2A4\uB7FD\uAC8C, \uADFC\uB370 \uC138\uAC8C!"
+  clientColor: {r: 0.43137255, g: 0.45490196, b: 0.5019608, a: 1}
+  requiredReputation: 10
+  fullMoney: 130
+  guaranteedReputation: 10
+  fullReputation: 15
+  deadlineSeconds: 300
+  pictures:
+  - id: knight
+    label: "\uC6A9\uAE30\uC0AC"
+    sprite: {fileID: 0}
+    defaultSize: {x: 8, y: 12}
+  - id: dragon
+    label: "\uD6C8\uB828\uC6A9 \uC6A9"
+    sprite: {fileID: 0}
+    defaultSize: {x: 8, y: 8}
+  - id: dumbbell
+    label: "\uBB34\uC1E0 \uC544\uB839"
+    sprite: {fileID: 0}
+    defaultSize: {x: 6, y: 4}
+  phrases:
+  - id: gym
+    text: "\uC6A9\uAE30\uC0AC \uD6C8\uB828\uC7A5"
+    defaultSize: {x: 12, y: 3}
+  - id: free
+    text: "\uCCAB \uC218\uB828 \uBB34\uB8CC"
+    defaultSize: {x: 10, y: 2}
+  - id: strong
+    text: "\uADFC\uC721\uC740 \uBC30\uC2E0\uD558\uC9C0 \uC54A\uB294\uB2E4"
+    defaultSize: {x: 14, y: 2}
+  - id: noble
+    text: "\uD488\uACA9 \uC788\uB294 \uB2E8\uB828"
+    defaultSize: {x: 10, y: 2}
+  interviewEntries:
+  - source: 0
+    label: "\uAC11\uC637\uACFC \uC6A9 \uC548\uC7A5"
+    text: "\uC798 \uB2E6\uC778 \uAC11\uC637\uACFC \uC6A9 \uC548\uC7A5. \uAC80\uC815\uACFC \uAE08\uC0C9 \uB9D0\uACE0 \uB2E4\uB978 \uC0C9\uC740 \uBCF4\uC774\uC9C0 \uC54A\uB294\uB2E4."
+    pressText: 
+    clueFact: "\uAC11\uC637\uACFC \uC6A9 \uC548\uC7A5\uC740 \uAC80\uC815\uACFC \uAE08\uC0C9\uBFD0\uC774\uB2E4."
+  - source: 0
+    label: "\uBCBD\uC758 \uAD6C\uD638"
+    text: "\u201C\uD55C \uBC88 \uB354!\u201D \u201C\uD3EC\uAE30 \uAE08\uC9C0!\u201D \uC804\uBD80 \uB450\uAEBC\uC6B4 \uAE00\uC528\uB85C\uB9CC \uC4F0\uC5EC \uC788\uB2E4."
+    pressText: 
+    clueFact: "\uBCBD\uC758 \uAD6C\uD638\uB294 \uBAA8\uB450 \uAD75\uC740 \uAE00\uC528\uB2E4."
+  - source: 0
+    label: "\uC904\uC9C0\uC5B4 \uAC78\uB9B0 \uCD08\uC0C1\uD654"
+    text: "\uC5ED\uB300 \uAD50\uAD00\uC758 \uCD08\uC0C1\uD654\uB4E4. \uC774\uC0C1\uD558\uAC8C \uBAA8\uB450 \uC624\uB978\uCABD \uC5BC\uAD74\uB9CC \uBCF4\uC778\uB2E4."
+    pressText: 
+    clueFact: "\uCD08\uC0C1\uD654 \uC18D \uC778\uBB3C\uC740 \uB298 \uC624\uB978\uCABD \uC5BC\uAD74\uB9CC \uBCF4\uC778\uB2E4."
+  - source: 1
+    label: "\uACE0\uAE09\uC2A4\uB7EC\uC6B4\uB370 \uC138\uAC8C\uC694?"
+    text: "\u201C\uADF8\uB798! \uC6B0\uC544\uD55C \uC8FC\uBA39! \uBAA8\uB974\uACA0\uB098?\u201D"
+    pressText: "\u201C\uADF8\uB9AC\uACE0 \uBCBD\uBCF4\uC5D0 \uC0AC\uB78C\uC774 \uC11C\uBA74 \uC790\uB9AC\uB294 \uC624\uB978\uCABD\uC774\uC57C. \uC67C\uCABD\uC740 \uC6A9\uC774 \uB0A0\uAC1C\uB97C \uD3B4\uB294 \uC790\uB9AC\uB2C8\uAE4C!\u201D"
+    clueFact: "\uC0AC\uB78C\uC774 \uC11C\uB294 \uC790\uB9AC\uB294 \uC624\uB978\uCABD\uC774\uB77C\uACE0 \uD588\uB2E4."
+  - source: 1
+    label: "\uC218\uB828\uC740 \uC5B4\uB5A4\uAC00\uC694?"
+    text: "\u201C\uCCAB\uB0A0\uC740 \uC6B8\uACE0, \uB458\uC9F8 \uB0A0\uC740 \uC6C3\uC9C0. \uB0B4\uAC00 \uB9D0\uC774\uC57C.\u201D"
+    pressText: 
+    clueFact: 
+  - source: 2
+    label: "\uACBD\uC7C1 \uD6C8\uB828\uC7A5 \uC18C\uC2DD"
+    text: "\u201C\uAC15 \uAC74\uB108 \uD6C8\uB828\uC7A5\uC774 \uCCAB \uC218\uB828\uC744 \uBB34\uB8CC\uB85C \uC5F4\uC5B4 \uC0AC\uB78C\uC774 \uAD6C\uB984\uCC98\uB7FC \uBAB0\uB838\uB2E4 \uD558\uC624!\u201D"
+    pressText: 
+    clueFact: "\uACBD\uC7C1 \uD6C8\uB828\uC7A5\uC774 \uBB34\uB8CC \uD589\uC0AC\uB85C \uBD90\uBE48\uB2E4."
+  - source: 3
+    label: "\uB300\uC7A5\uAC04\uC758 \uC18C\uBB38"
+    text: "\u201C\uAC15 \uAD50\uAD00\uC774 \u2018\uC6B0\uB9AC\uB3C4 \uACF5\uC9DC\uB85C \uD55C \uBC88 \uBCF4\uC5EC \uC8FC\uBA74 \uB420 \uD150\uB370\u2019 \uD558\uACE0 \uC911\uC5BC\uAC70\uB9AC\uB354\uAD70.\u201D"
+    pressText: 
+    clueFact: "\uACF5\uC9DC\uB85C \uBCF4\uC5EC \uC8FC\uBA74 \uB41C\uB2E4\uACE0 \uC911\uC5BC\uAC70\uB838\uB2E4\uACE0 \uD55C\uB2E4."
+  conditions:
+  - type: 1
+    targetId: 
+    count: 2
+    ratio: 0
+    description: "\uC0C9 2\uAC1C \uC774\uD558"
+    goodReaction: "\u201C\uC808\uC81C\uB41C \uBA4B\uC774\uAD70.\u201D"
+    badReaction: "\u201C\uC11C\uCEE4\uC2A4\uB2E8\uC774 \uC654\uB098?\u201D"
+  - type: 4
+    targetId: 
+    count: 0
+    ratio: 0
+    description: "\uBAA8\uB4E0 \uBB38\uAD6C\uC5D0 \uAC00\uC7A5 \uAD75\uC740 \uAE00\uC528\uCCB4"
+    goodReaction: "\u201C\uAE00\uC528\uC5D0 \uADFC\uC721\uC774 \uBD99\uC5C8\uC5B4!\u201D"
+    badReaction: "\u201C\uAE00\uC528\uAC00 \uBC25\uC744 \uAD76\uC5C8\uB098?\u201D"
+  - type: 5
+    targetId: free
+    count: 0
+    ratio: 0
+    description: "\u201C\uCCAB \uC218\uB828 \uBB34\uB8CC\u201D \uBB38\uAD6C \uB123\uAE30"
+    goodReaction: "\u201C\uC774\uB7EC\uBA74 \uC800\uCABD\uC5D0 \uC548 \uC9C0\uC9C0!\u201D"
+    badReaction: "\u201C\uAC74\uB108\uD3B8\uC73C\uB85C \uB2E4 \uAC00\uACA0\uAD70\u2026\u201D"
+  - type: 6
+    targetId: knight
+    count: 0
+    ratio: 0
+    description: "\uC778\uBB3C \uADF8\uB9BC\uC740 \uC624\uB978\uCABD \uC808\uBC18\uC5D0"
+    goodReaction: "\u201C\uADF8\uB798, \uAC70\uAE30\uAC00 \uB0B4 \uC790\uB9AC\uC57C!\u201D"
+    badReaction: "\u201C\uAC70\uAE34 \uC6A9 \uB0A0\uAC1C\uC5D0 \uB9DE\uB294 \uC790\uB9AC\uC778\uB370.\u201D"
