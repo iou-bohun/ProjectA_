@@ -93,7 +93,7 @@ namespace MakeItPop
         {
             var lines = new List<string>();
             for (int i = 0; i < CurrentCommission.interviewEntries.Count; i++)
-                if (IsClueFound(i)) lines.Add("· " + CurrentCommission.interviewEntries[i].clueFact);
+                if (IsClueFound(i)) lines.Add("· " + Config.GetText(CurrentCommission.interviewEntries[i].clueKey));
             return lines.Count == 0 ? "아직 적은 단서가 없다." : string.Join("\n", lines);
         }
 

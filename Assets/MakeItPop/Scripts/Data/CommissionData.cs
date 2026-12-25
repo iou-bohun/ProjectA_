@@ -24,10 +24,10 @@ namespace MakeItPop
         [TextArea] public string text;
         [Tooltip("비워 두지 않으면 '더 캐묻기' 버튼이 나오고, 캐물어야 단서를 얻는다")]
         [TextArea] public string pressText;
-        [Tooltip("수첩에 적히는 사실. 비워 두면 단서가 아닌 항목이 된다")]
-        [TextArea] public string clueFact;
+        [Tooltip("수첩에 적히는 사실의 문구 key. 비워 두면 단서가 아닌 항목이 된다")]
+        public string clueKey;
 
-        public bool HasClue => !string.IsNullOrEmpty(clueFact);
+        public bool HasClue => !string.IsNullOrEmpty(clueKey);
         public bool NeedsPress => !string.IsNullOrEmpty(pressText);
     }
 
@@ -36,9 +36,14 @@ namespace MakeItPop
     public class PictureOption
     {
         public string id;
-        public string label;
-        [Tooltip("비워 두면 임시 사각형으로 보인다. 나중에 실제 그림을 넣으면 된다")]
+        [Tooltip("이름의 문구 key (Data/strings.csv)")]
+        public string labelKey;
+        [Tooltip("색을 넣을 아래 그림(_tint). 비워 두면 임시 사각형으로 보인다")]
         public Sprite sprite;
+        [Tooltip("색을 넣지 않고 위에 겹치는 그림(_detail)")]
+        public Sprite detailSprite;
+        [Tooltip("그림 고르기 팝업의 견본에 칠할 색의 id")]
+        public string sampleColorId;
         [Tooltip("처음 놓일 때의 크기(칸)")]
         public Vector2Int defaultSize = new Vector2Int(6, 6);
     }
@@ -48,7 +53,8 @@ namespace MakeItPop
     public class PhraseOption
     {
         public string id;
-        public string text;
+        [Tooltip("문구 key (Data/strings.csv)")]
+        public string textKey;
         [Tooltip("처음 놓일 때의 크기(칸)")]
         public Vector2Int defaultSize = new Vector2Int(10, 2);
     }
@@ -82,10 +88,23 @@ namespace MakeItPop
         [Range(0f, 1f)] public float ratio;
         [Tooltip("결과 화면의 상세 채점에 보이는 설명")]
         public string description;
-        [Tooltip("작업 중 이 조건을 새로 만족했을 때의 반응")]
-        public string goodReaction;
-        [Tooltip("작업 중 이 조건이 깨졌을 때의 반응")]
-        public string badReaction;
+        [Tooltip("작업 중 이 조건을 새로 만족했을 때의 반응의 문구 key")]
+        public string goodReactionKey;
+        [Tooltip("작업 중 이 조건이 깨졌을 때의 반응의 문구 key")]
+        public string badReactionKey;
+    }
+
+    /// <summary>작업 중 클라이언트의 기분.</summary>
+    public enum ClientMood { Neutral, Worried, Happy, Delighted, Upset }
+
+    /// <summary>기분 하나의 표정 그림. 표정마다 크기가 달라 위치도 따로 적는다.</summary>
+    [Serializable]
+    public class ClientFace
+    {
+        public ClientMood mood;
+        public Sprite sprite;
+        [Tooltip("화면 가운데 기준 위치 (layout.json의 anchored_from_center)")]
+        public Vector2 position;
     }
 
     /// <summary>의뢰 하나에 필요한 모든 내용. 프로젝트 창에서 선택하면 Inspector로 수정할 수 있다.</summary>
@@ -94,10 +113,17 @@ namespace MakeItPop
     {
         [Header("클라이언트")]
         public string id;
-        public string clientName;
+        [Tooltip("이름의 문구 key")]
+        public string clientNameKey;
         public string clientJob;
-        [TextArea] public string requestLine;
+        [Tooltip("의뢰의 말의 문구 key")]
+        public string requestKey;
+        [Tooltip("편집했지만 달라진 조건이 없을 때 하는 말의 문구 key")]
+        public string idleReactionKey = "ui.react_idle";
         public Color clientColor = Color.gray;
+        [Tooltip("비워 두면 작업대에서 임시 사각형과 기호 표정으로 보인다")]
+        public Sprite bodySprite;
+        public List<ClientFace> faces = new List<ClientFace>();
 
         [Header("해금과 보상")]
         [Tooltip("이 평판 이상이면 의뢰가 열린다")]

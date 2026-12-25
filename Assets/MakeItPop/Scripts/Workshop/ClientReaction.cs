@@ -10,9 +10,16 @@ namespace MakeItPop
     /// </summary>
     public class ClientReaction : MonoBehaviour
     {
-        [SerializeField] private Image portrait;
-        [SerializeField] private Text faceText;
+        [SerializeField] private PaperLabel nameLabel;
         [SerializeField] private Text speechText;
+
+        [Header("그림이 있는 클라이언트")]
+        [SerializeField] private Image body;
+        [SerializeField] private Image face;
+
+        [Header("그림이 없을 때의 임시 표시")]
+        [SerializeField] private Image placeholder;
+        [SerializeField] private Text placeholderFace;
 
         private GameSession session;
         private PosterDesign design;
@@ -23,9 +30,18 @@ namespace MakeItPop
         {
             session = newSession;
             design = newDesign;
-            portrait.color = session.CurrentCommission.clientColor;
+            CommissionData commission = session.CurrentCommission;
+
+            bool hasArt = commission.bodySprite != null;
+            body.gameObject.SetActive(hasArt);
+            face.gameObject.SetActive(hasArt);
+            placeholder.gameObject.SetActive(!hasArt);
+            body.sprite = commission.bodySprite;
+            placeholder.color = commission.clientColor;
+
+            nameLabel.SetText(session.Config.GetText(commission.clientNameKey));
             previous = Evaluate();
-            Show("・_・", "작업을 지켜보고 있다.");
+            Show(ClientMood.Neutral, commission.requestKey);
         }
 
         /// <summary>벽보가 바뀔 때마다 부른다. 연속으로 편집하는 동안에는 반응을 미룬다.</summary>
@@ -52,18 +68,40 @@ namespace MakeItPop
             previous = now;
 
             // 나빠진 점을 먼저 말한다.
-            if (broken != null) Show(">_<", broken.condition.badReaction);
-            else if (solved != null) Show("^_^", solved.condition.goodReaction);
-            else Show("・_・", "흠…");
+            if (broken != null) Show(ClientMood.Upset, broken.condition.badReactionKey);
+            else if (solved != null)
+            {
+                bool all = DesignEvaluator.CountSatisfied(now) == now.Count;
+                Show(all ? ClientMood.Delighted : ClientMood.Happy, solved.condition.goodReactionKey);
+            }
+            else Show(ClientMood.Worried, session.CurrentCommission.idleReactionKey);
         }
 
         private List<ConditionResult> Evaluate() =>
             DesignEvaluator.Evaluate(design, session.CurrentCommission, session.Config, session.CurrentTolerance());
 
-        private void Show(string face, string speech)
+        private void Show(ClientMood mood, string speechKey)
         {
-            faceText.text = face;
-            speechText.text = speech;
+            speechText.text = session.Config.GetText(speechKey);
+            placeholderFace.text = PlaceholderFace(mood);
+
+            ClientFace art = session.CurrentCommission.faces.Find(f => f.mood == mood);
+            if (art == null) return;
+            face.sprite = art.sprite;
+            face.SetNativeSize();
+            face.rectTransform.anchoredPosition = art.position;
+        }
+
+        private static string PlaceholderFace(ClientMood mood)
+        {
+            switch (mood)
+            {
+                case ClientMood.Happy: return "^_^";
+                case ClientMood.Delighted: return "^o^";
+                case ClientMood.Upset: return ">_<";
+                case ClientMood.Worried: return "-_-";
+                default: return "・_・";
+            }
         }
     }
 }

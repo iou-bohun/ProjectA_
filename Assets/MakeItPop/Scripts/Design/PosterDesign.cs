@@ -11,7 +11,8 @@ namespace MakeItPop
         public ItemKind kind;
         public string optionId;  // PictureOption 또는 PhraseOption의 id
         public string label;     // 화면에 보이는 글
-        public Sprite sprite;    // 그림일 때만 사용 (없으면 임시 사각형)
+        public Sprite sprite;    // 그림일 때만 사용. 색을 넣는 아래 그림 (없으면 임시 사각형)
+        public Sprite detailSprite; // 그림일 때만 사용. 색을 넣지 않고 위에 겹치는 그림
         public RectInt rect;     // 격자 칸 단위. 왼쪽 위가 (0, 0)
         public string colorId;
         public string fontId;    // 문구일 때만 사용
@@ -20,6 +21,7 @@ namespace MakeItPop
     /// <summary>
     /// 완성한 벽보의 데이터. 화면(UI)과 분리되어 있어서
     /// 작업대, 채점, 결과 화면이 같은 데이터를 함께 쓴다.
+    /// items의 순서가 겹치는 순서이며, 뒤에 있는 항목이 앞에 보인다.
     /// </summary>
     public class PosterDesign
     {

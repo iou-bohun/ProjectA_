@@ -93,14 +93,14 @@ namespace MakeItPop
                 string state = !unlocked ? $"잠김 (평판 {c.requiredReputation} 필요)"
                     : best < 0 ? "새 의뢰"
                     : $"최고 기록 {best}/{c.conditions.Count}";
-                commissionButtons[i].Label = $"{i + 1}. {c.clientName}\n{state}";
+                commissionButtons[i].Label = $"{i + 1}. {config.GetText(c.clientNameKey)}\n{state}";
                 commissionButtons[i].Interactable = unlocked;
             }
 
             bool canAccept = session.IsUnlocked(selected);
             bool retry = session.BestSatisfied(selected) >= 0;
             commissionDetail.text = canAccept
-                ? $"{selected.clientJob} {selected.clientName}\n\n“{selected.requestLine}”\n\n" +
+                ? $"{selected.clientJob} {config.GetText(selected.clientNameKey)}\n\n“{config.GetText(selected.requestKey)}”\n\n" +
                   $"보수 최대 {selected.fullMoney}   평판 최대 {selected.fullReputation}\n" +
                   $"작업 마감 {selected.deadlineSeconds / 60f:0.#}분" +
                   (retry ? "\n\n재도전 보수는 이전 최고 기록보다 나아진 만큼만 받습니다." : "")

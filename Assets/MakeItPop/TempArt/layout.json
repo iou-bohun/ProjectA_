@@ -1,0 +1,1851 @@
+{
+ "placeholder": true,
+ "version": "temp-0.2",
+ "reference_resolution": [
+  1920,
+  1080
+ ],
+ "pixels_per_unit": 200,
+ "coordinate_note": "x,y와 rect는 화면 왼쪽 위 기준(1920x1080). anchored_from_center는 화면 가운데 기준, 위쪽이 +",
+ "sprites": [
+  {
+   "file": "desk/wood_background.png",
+   "px": [
+    3840,
+    1860
+   ],
+   "size_1080p": [
+    2560,
+    1240
+   ],
+   "center_from_top_left": [
+    960,
+    540
+   ],
+   "anchored_from_center": [
+    0,
+    0
+   ],
+   "scene": "기본 화면",
+   "draw_order": -1,
+   "note": "1.5배 해상도",
+   "placeholder": true
+  },
+  {
+   "file": "desk/mat.png",
+   "px": [
+    3708,
+    2068
+   ],
+   "size_1080p": [
+    1854.0,
+    1034.0
+   ],
+   "center_from_top_left": [
+    962.5,
+    547.0
+   ],
+   "anchored_from_center": [
+    2.5,
+    -7.0
+   ],
+   "scene": "기본 화면",
+   "draw_order": 0,
+   "placeholder": true
+  },
+  {
+   "file": "poster/poster_frame.png",
+   "px": [
+    1512,
+    2036
+   ],
+   "size_1080p": [
+    756.0,
+    1018.0
+   ],
+   "center_from_top_left": [
+    962.0,
+    546.0
+   ],
+   "anchored_from_center": [
+    2.0,
+    -6.0
+   ],
+   "scene": "기본 화면",
+   "draw_order": 1,
+   "placeholder": true
+  },
+  {
+   "file": "poster/poster_sheet.png",
+   "px": [
+    1400,
+    1948
+   ],
+   "size_1080p": [
+    700.0,
+    974.0
+   ],
+   "center_from_top_left": [
+    960.5,
+    542.5
+   ],
+   "anchored_from_center": [
+    0.5,
+    -2.5
+   ],
+   "scene": "기본 화면",
+   "draw_order": 2,
+   "placeholder": true
+  },
+  {
+   "file": "poster/poster_grid.png",
+   "px": [
+    1368,
+    1912
+   ],
+   "size_1080p": [
+    684.0,
+    956.0
+   ],
+   "center_from_top_left": [
+    960.0,
+    540.0
+   ],
+   "anchored_from_center": [
+    0.0,
+    0.0
+   ],
+   "scene": "기본 화면",
+   "draw_order": 3,
+   "placeholder": true
+  },
+  {
+   "file": "poster/item_dragon_tint.png",
+   "px": [
+    656,
+    700
+   ],
+   "size_1080p": [
+    328.0,
+    350.0
+   ],
+   "center_from_top_left": [
+    1130.5,
+    514.5
+   ],
+   "anchored_from_center": [
+    170.5,
+    25.5
+   ],
+   "scene": "기본 화면",
+   "draw_order": 4,
+   "tint": "#6fae52",
+   "placeholder": true
+  },
+  {
+   "file": "poster/item_dragon_detail.png",
+   "px": [
+    656,
+    700
+   ],
+   "size_1080p": [
+    328.0,
+    350.0
+   ],
+   "center_from_top_left": [
+    1130.5,
+    514.5
+   ],
+   "anchored_from_center": [
+    170.5,
+    25.5
+   ],
+   "scene": "기본 화면",
+   "draw_order": 5,
+   "placeholder": true
+  },
+  {
+   "file": "poster/item_bread_tint.png",
+   "px": [
+    1024,
+    684
+   ],
+   "size_1080p": [
+    512.0,
+    342.0
+   ],
+   "center_from_top_left": [
+    964.5,
+    700.5
+   ],
+   "anchored_from_center": [
+    4.5,
+    -160.5
+   ],
+   "scene": "기본 화면",
+   "draw_order": 6,
+   "tint": "#f58f3c",
+   "placeholder": true
+  },
+  {
+   "file": "poster/item_bread_detail.png",
+   "px": [
+    1024,
+    684
+   ],
+   "size_1080p": [
+    512.0,
+    342.0
+   ],
+   "center_from_top_left": [
+    964.5,
+    700.5
+   ],
+   "anchored_from_center": [
+    4.5,
+    -160.5
+   ],
+   "scene": "기본 화면",
+   "draw_order": 7,
+   "placeholder": true
+  },
+  {
+   "file": "poster/item_flags_tint.png",
+   "px": [
+    1368,
+    184
+   ],
+   "size_1080p": [
+    684.0,
+    92.0
+   ],
+   "center_from_top_left": [
+    960.5,
+    120.5
+   ],
+   "anchored_from_center": [
+    0.5,
+    419.5
+   ],
+   "scene": "기본 화면",
+   "draw_order": 8,
+   "tint": "#fbc93d",
+   "placeholder": true
+  },
+  {
+   "file": "poster/item_flags_detail.png",
+   "px": [
+    1368,
+    184
+   ],
+   "size_1080p": [
+    684.0,
+    92.0
+   ],
+   "center_from_top_left": [
+    960.5,
+    120.5
+   ],
+   "anchored_from_center": [
+    0.5,
+    419.5
+   ],
+   "scene": "기본 화면",
+   "draw_order": 9,
+   "placeholder": true
+  },
+  {
+   "file": "poster/select_handle.png",
+   "px": [
+    60,
+    60
+   ],
+   "size_1080p": [
+    30.0,
+    30.0
+   ],
+   "center_from_top_left": [
+    653.5,
+    359.5
+   ],
+   "anchored_from_center": [
+    -306.5,
+    180.5
+   ],
+   "scene": "기본 화면",
+   "draw_order": 10,
+   "placeholder": true
+  },
+  {
+   "file": "poster/select_dash.png",
+   "px": [
+    32,
+    16
+   ],
+   "size_1080p": [
+    16.0,
+    8.0
+   ],
+   "center_from_top_left": [
+    661.0,
+    359.0
+   ],
+   "anchored_from_center": [
+    -299.0,
+    181.0
+   ],
+   "scene": "위치 없음(대체 상태)",
+   "draw_order": 11,
+   "placeholder": true
+  },
+  {
+   "file": "tools/pictures_pile.png",
+   "px": [
+    364,
+    352
+   ],
+   "size_1080p": [
+    182.0,
+    176.0
+   ],
+   "center_from_top_left": [
+    49.0,
+    248.0
+   ],
+   "anchored_from_center": [
+    -911.0,
+    292.0
+   ],
+   "scene": "기본 화면",
+   "draw_order": 12,
+   "placeholder": true
+  },
+  {
+   "file": "tools/phrases_pile.png",
+   "px": [
+    484,
+    256
+   ],
+   "size_1080p": [
+    242.0,
+    128.0
+   ],
+   "center_from_top_left": [
+    39.0,
+    466.0
+   ],
+   "anchored_from_center": [
+    -921.0,
+    74.0
+   ],
+   "scene": "기본 화면",
+   "draw_order": 13,
+   "placeholder": true
+  },
+  {
+   "file": "tools/paint_pile.png",
+   "px": [
+    380,
+    412
+   ],
+   "size_1080p": [
+    190.0,
+    206.0
+   ],
+   "center_from_top_left": [
+    60.0,
+    680.5
+   ],
+   "anchored_from_center": [
+    -900.0,
+    -140.5
+   ],
+   "scene": "기본 화면",
+   "draw_order": 14,
+   "placeholder": true
+  },
+  {
+   "file": "tools/stamp.png",
+   "px": [
+    264,
+    292
+   ],
+   "size_1080p": [
+    132.0,
+    146.0
+   ],
+   "center_from_top_left": [
+    95.5,
+    916.0
+   ],
+   "anchored_from_center": [
+    -864.5,
+    -376.0
+   ],
+   "scene": "기본 화면",
+   "draw_order": 15,
+   "placeholder": true
+  },
+  {
+   "file": "tools/stamp_selected.png",
+   "px": [
+    260,
+    296
+   ],
+   "size_1080p": [
+    130.0,
+    148.0
+   ],
+   "center_from_top_left": [
+    94.0,
+    918.5
+   ],
+   "anchored_from_center": [
+    -866.0,
+    -378.5
+   ],
+   "scene": "위치 없음(대체 상태)",
+   "draw_order": 16,
+   "placeholder": true
+  },
+  {
+   "file": "hud/clock.png",
+   "px": [
+    976,
+    380
+   ],
+   "size_1080p": [
+    488.0,
+    190.0
+   ],
+   "center_from_top_left": [
+    365.0,
+    88.0
+   ],
+   "anchored_from_center": [
+    -595.0,
+    452.0
+   ],
+   "scene": "기본 화면",
+   "draw_order": 17,
+   "placeholder": true
+  },
+  {
+   "file": "hud/clock_pie.png",
+   "px": [
+    164,
+    164
+   ],
+   "size_1080p": [
+    82.0,
+    82.0
+   ],
+   "center_from_top_left": [
+    464.0,
+    82.0
+   ],
+   "anchored_from_center": [
+    -496.0,
+    458.0
+   ],
+   "scene": "기본 화면",
+   "draw_order": 18,
+   "placeholder": true
+  },
+  {
+   "file": "hud/clock_hand.png",
+   "px": [
+    28,
+    88
+   ],
+   "size_1080p": [
+    14.0,
+    44.0
+   ],
+   "center_from_top_left": [
+    464.0,
+    68.0
+   ],
+   "anchored_from_center": [
+    -496.0,
+    472.0
+   ],
+   "scene": "기본 화면",
+   "draw_order": 19,
+   "pivot_normalized": [
+    0.5,
+    0.18181818181818177
+   ],
+   "placeholder": true
+  },
+  {
+   "file": "client/frame.png",
+   "px": [
+    652,
+    636
+   ],
+   "size_1080p": [
+    326.0,
+    318.0
+   ],
+   "center_from_top_left": [
+    1721.0,
+    200.5
+   ],
+   "anchored_from_center": [
+    761.0,
+    339.5
+   ],
+   "scene": "기본 화면",
+   "draw_order": 20,
+   "placeholder": true
+  },
+  {
+   "file": "client/backdrop.png",
+   "px": [
+    528,
+    472
+   ],
+   "size_1080p": [
+    264.0,
+    236.0
+   ],
+   "center_from_top_left": [
+    1718.5,
+    209.0
+   ],
+   "anchored_from_center": [
+    758.5,
+    331.0
+   ],
+   "scene": "기본 화면",
+   "draw_order": 21,
+   "placeholder": true
+  },
+  {
+   "file": "client/ovenja_body.png",
+   "px": [
+    352,
+    432
+   ],
+   "size_1080p": [
+    176.0,
+    216.0
+   ],
+   "center_from_top_left": [
+    1722.0,
+    214.0
+   ],
+   "anchored_from_center": [
+    762.0,
+    326.0
+   ],
+   "scene": "기본 화면",
+   "draw_order": 22,
+   "placeholder": true
+  },
+  {
+   "file": "client/ovenja_face_neutral.png",
+   "px": [
+    156,
+    136
+   ],
+   "size_1080p": [
+    78.0,
+    68.0
+   ],
+   "center_from_top_left": [
+    1718.5,
+    247.5
+   ],
+   "anchored_from_center": [
+    758.5,
+    292.5
+   ],
+   "scene": "위치 없음(대체 상태)",
+   "draw_order": 23,
+   "placeholder": true
+  },
+  {
+   "file": "client/ovenja_face_worried.png",
+   "px": [
+    156,
+    152
+   ],
+   "size_1080p": [
+    78.0,
+    76.0
+   ],
+   "center_from_top_left": [
+    1718.5,
+    246.5
+   ],
+   "anchored_from_center": [
+    758.5,
+    293.5
+   ],
+   "scene": "기본 화면",
+   "draw_order": 24,
+   "placeholder": true
+  },
+  {
+   "file": "client/ovenja_face_happy.png",
+   "px": [
+    156,
+    148
+   ],
+   "size_1080p": [
+    78.0,
+    74.0
+   ],
+   "center_from_top_left": [
+    1718.5,
+    247.5
+   ],
+   "anchored_from_center": [
+    758.5,
+    292.5
+   ],
+   "scene": "위치 없음(대체 상태)",
+   "draw_order": 25,
+   "placeholder": true
+  },
+  {
+   "file": "client/ovenja_face_delighted.png",
+   "px": [
+    156,
+    164
+   ],
+   "size_1080p": [
+    78.0,
+    82.0
+   ],
+   "center_from_top_left": [
+    1718.0,
+    247.5
+   ],
+   "anchored_from_center": [
+    758.0,
+    292.5
+   ],
+   "scene": "위치 없음(대체 상태)",
+   "draw_order": 26,
+   "placeholder": true
+  },
+  {
+   "file": "client/ovenja_face_upset.png",
+   "px": [
+    156,
+    156
+   ],
+   "size_1080p": [
+    78.0,
+    78.0
+   ],
+   "center_from_top_left": [
+    1718.5,
+    249.5
+   ],
+   "anchored_from_center": [
+    758.5,
+    290.5
+   ],
+   "scene": "위치 없음(대체 상태)",
+   "draw_order": 27,
+   "placeholder": true
+  },
+  {
+   "file": "tools/layers_pile.png",
+   "px": [
+    436,
+    272
+   ],
+   "size_1080p": [
+    218.0,
+    136.0
+   ],
+   "center_from_top_left": [
+    1898.0,
+    464.0
+   ],
+   "anchored_from_center": [
+    938.0,
+    76.0
+   ],
+   "scene": "기본 화면",
+   "draw_order": 29,
+   "placeholder": true
+  },
+  {
+   "file": "tools/notebook.png",
+   "px": [
+    420,
+    416
+   ],
+   "size_1080p": [
+    210.0,
+    208.0
+   ],
+   "center_from_top_left": [
+    1890.0,
+    676.0
+   ],
+   "anchored_from_center": [
+    930.0,
+    -136.0
+   ],
+   "scene": "기본 화면",
+   "draw_order": 30,
+   "placeholder": true
+  },
+  {
+   "file": "tools/check_magnifier.png",
+   "px": [
+    320,
+    372
+   ],
+   "size_1080p": [
+    160.0,
+    186.0
+   ],
+   "center_from_top_left": [
+    1643.0,
+    980.5
+   ],
+   "anchored_from_center": [
+    683.0,
+    -440.5
+   ],
+   "scene": "기본 화면",
+   "draw_order": 31,
+   "placeholder": true
+  },
+  {
+   "file": "tools/submit_seal.png",
+   "px": [
+    428,
+    540
+   ],
+   "size_1080p": [
+    214.0,
+    270.0
+   ],
+   "center_from_top_left": [
+    1801.0,
+    958.0
+   ],
+   "anchored_from_center": [
+    841.0,
+    -418.0
+   ],
+   "scene": "기본 화면",
+   "draw_order": 32,
+   "placeholder": true
+  },
+  {
+   "file": "ui/label_cream.png",
+   "px": [
+    272,
+    120
+   ],
+   "size_1080p": [
+    136.0,
+    60.0
+   ],
+   "center_from_top_left": [
+    762.0,
+    325.0
+   ],
+   "anchored_from_center": [
+    -198.0,
+    215.0
+   ],
+   "scene": "위치 없음(대체 상태)",
+   "draw_order": 34,
+   "nine_slice_border_px": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "placeholder": true
+  },
+  {
+   "file": "ui/label_yellow.png",
+   "px": [
+    268,
+    116
+   ],
+   "size_1080p": [
+    134.0,
+    58.0
+   ],
+   "center_from_top_left": [
+    761.0,
+    384.0
+   ],
+   "anchored_from_center": [
+    -199.0,
+    156.0
+   ],
+   "scene": "위치 없음(대체 상태)",
+   "draw_order": 35,
+   "nine_slice_border_px": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "placeholder": true
+  },
+  {
+   "file": "ui/label_red.png",
+   "px": [
+    272,
+    120
+   ],
+   "size_1080p": [
+    136.0,
+    60.0
+   ],
+   "center_from_top_left": [
+    762.0,
+    446.0
+   ],
+   "anchored_from_center": [
+    -198.0,
+    94.0
+   ],
+   "scene": "위치 없음(대체 상태)",
+   "draw_order": 36,
+   "nine_slice_border_px": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "placeholder": true
+  },
+  {
+   "file": "ui/label_green.png",
+   "px": [
+    272,
+    116
+   ],
+   "size_1080p": [
+    136.0,
+    58.0
+   ],
+   "center_from_top_left": [
+    762.0,
+    505.5
+   ],
+   "anchored_from_center": [
+    -198.0,
+    34.5
+   ],
+   "scene": "위치 없음(대체 상태)",
+   "draw_order": 37,
+   "nine_slice_border_px": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "placeholder": true
+  },
+  {
+   "file": "deco/pencil_red.png",
+   "px": [
+    184,
+    372
+   ],
+   "size_1080p": [
+    92.0,
+    186.0
+   ],
+   "center_from_top_left": [
+    250.0,
+    1068.5
+   ],
+   "anchored_from_center": [
+    -710.0,
+    -528.5
+   ],
+   "scene": "기본 화면",
+   "draw_order": 38,
+   "placeholder": true
+  },
+  {
+   "file": "deco/pencil_purple.png",
+   "px": [
+    112,
+    392
+   ],
+   "size_1080p": [
+    56.0,
+    196.0
+   ],
+   "center_from_top_left": [
+    280.0,
+    1064.5
+   ],
+   "anchored_from_center": [
+    -680.0,
+    -524.5
+   ],
+   "scene": "기본 화면",
+   "draw_order": 39,
+   "placeholder": true
+  },
+  {
+   "file": "deco/scissors.png",
+   "px": [
+    388,
+    356
+   ],
+   "size_1080p": [
+    194.0,
+    178.0
+   ],
+   "center_from_top_left": [
+    1439.0,
+    955.0
+   ],
+   "anchored_from_center": [
+    479.0,
+    -415.0
+   ],
+   "scene": "기본 화면",
+   "draw_order": 40,
+   "placeholder": true
+  },
+  {
+   "file": "deco/scrap_orange.png",
+   "px": [
+    56,
+    64
+   ],
+   "size_1080p": [
+    28.0,
+    32.0
+   ],
+   "center_from_top_left": [
+    560.5,
+    485.0
+   ],
+   "anchored_from_center": [
+    -399.5,
+    55.0
+   ],
+   "scene": "기본 화면",
+   "draw_order": 41,
+   "placeholder": true
+  },
+  {
+   "file": "deco/scrap_green.png",
+   "px": [
+    68,
+    52
+   ],
+   "size_1080p": [
+    34.0,
+    26.0
+   ],
+   "center_from_top_left": [
+    585.0,
+    1062.0
+   ],
+   "anchored_from_center": [
+    -375.0,
+    -522.0
+   ],
+   "scene": "기본 화면",
+   "draw_order": 42,
+   "placeholder": true
+  },
+  {
+   "file": "deco/scrap_pink.png",
+   "px": [
+    60,
+    64
+   ],
+   "size_1080p": [
+    30.0,
+    32.0
+   ],
+   "center_from_top_left": [
+    1333.5,
+    601.0
+   ],
+   "anchored_from_center": [
+    373.5,
+    -61.0
+   ],
+   "scene": "기본 화면",
+   "draw_order": 43,
+   "placeholder": true
+  },
+  {
+   "file": "deco/scrap_yellow.png",
+   "px": [
+    52,
+    60
+   ],
+   "size_1080p": [
+    26.0,
+    30.0
+   ],
+   "center_from_top_left": [
+    1494.5,
+    427.0
+   ],
+   "anchored_from_center": [
+    534.5,
+    113.0
+   ],
+   "scene": "기본 화면",
+   "draw_order": 44,
+   "placeholder": true
+  },
+  {
+   "file": "popup/color_ring.png",
+   "px": [
+    172,
+    172
+   ],
+   "size_1080p": [
+    86.0,
+    86.0
+   ],
+   "center_from_top_left": [
+    394.0,
+    630.0
+   ],
+   "anchored_from_center": [
+    -566.0,
+    -90.0
+   ],
+   "scene": "색 팝업",
+   "draw_order": 47,
+   "placeholder": true
+  },
+  {
+   "file": "popup/pot_black.png",
+   "px": [
+    176,
+    176
+   ],
+   "size_1080p": [
+    88.0,
+    88.0
+   ],
+   "center_from_top_left": [
+    259.0,
+    643.5
+   ],
+   "anchored_from_center": [
+    -701.0,
+    -103.5
+   ],
+   "scene": "색 팝업",
+   "name_ko": "검정",
+   "draw_order": 48,
+   "placeholder": true
+  },
+  {
+   "file": "popup/pot_white.png",
+   "px": [
+    176,
+    176
+   ],
+   "size_1080p": [
+    88.0,
+    88.0
+   ],
+   "center_from_top_left": [
+    328.0,
+    643.5
+   ],
+   "anchored_from_center": [
+    -632.0,
+    -103.5
+   ],
+   "scene": "색 팝업",
+   "name_ko": "하양",
+   "draw_order": 49,
+   "placeholder": true
+  },
+  {
+   "file": "popup/pot_red.png",
+   "px": [
+    176,
+    176
+   ],
+   "size_1080p": [
+    88.0,
+    88.0
+   ],
+   "center_from_top_left": [
+    397.0,
+    643.5
+   ],
+   "anchored_from_center": [
+    -563.0,
+    -103.5
+   ],
+   "scene": "색 팝업",
+   "name_ko": "빨강",
+   "draw_order": 50,
+   "placeholder": true
+  },
+  {
+   "file": "popup/pot_orange.png",
+   "px": [
+    176,
+    176
+   ],
+   "size_1080p": [
+    88.0,
+    88.0
+   ],
+   "center_from_top_left": [
+    466.0,
+    643.5
+   ],
+   "anchored_from_center": [
+    -494.0,
+    -103.5
+   ],
+   "scene": "색 팝업",
+   "name_ko": "주황",
+   "draw_order": 51,
+   "placeholder": true
+  },
+  {
+   "file": "popup/pot_yellow.png",
+   "px": [
+    176,
+    176
+   ],
+   "size_1080p": [
+    88.0,
+    88.0
+   ],
+   "center_from_top_left": [
+    535.0,
+    643.5
+   ],
+   "anchored_from_center": [
+    -425.0,
+    -103.5
+   ],
+   "scene": "색 팝업",
+   "name_ko": "노랑",
+   "draw_order": 52,
+   "placeholder": true
+  },
+  {
+   "file": "popup/pot_green.png",
+   "px": [
+    176,
+    176
+   ],
+   "size_1080p": [
+    88.0,
+    88.0
+   ],
+   "center_from_top_left": [
+    259.0,
+    777.5
+   ],
+   "anchored_from_center": [
+    -701.0,
+    -237.5
+   ],
+   "scene": "색 팝업",
+   "name_ko": "초록",
+   "draw_order": 53,
+   "placeholder": true
+  },
+  {
+   "file": "popup/pot_blue.png",
+   "px": [
+    176,
+    176
+   ],
+   "size_1080p": [
+    88.0,
+    88.0
+   ],
+   "center_from_top_left": [
+    328.0,
+    777.5
+   ],
+   "anchored_from_center": [
+    -632.0,
+    -237.5
+   ],
+   "scene": "색 팝업",
+   "name_ko": "파랑",
+   "draw_order": 54,
+   "placeholder": true
+  },
+  {
+   "file": "popup/pot_purple.png",
+   "px": [
+    176,
+    176
+   ],
+   "size_1080p": [
+    88.0,
+    88.0
+   ],
+   "center_from_top_left": [
+    397.0,
+    777.5
+   ],
+   "anchored_from_center": [
+    -563.0,
+    -237.5
+   ],
+   "scene": "색 팝업",
+   "name_ko": "보라",
+   "draw_order": 55,
+   "placeholder": true
+  },
+  {
+   "file": "popup/pot_gold.png",
+   "px": [
+    176,
+    176
+   ],
+   "size_1080p": [
+    88.0,
+    88.0
+   ],
+   "center_from_top_left": [
+    466.0,
+    777.5
+   ],
+   "anchored_from_center": [
+    -494.0,
+    -237.5
+   ],
+   "scene": "색 팝업",
+   "name_ko": "금색",
+   "draw_order": 56,
+   "placeholder": true
+  },
+  {
+   "file": "popup/pot_brown.png",
+   "px": [
+    176,
+    176
+   ],
+   "size_1080p": [
+    88.0,
+    88.0
+   ],
+   "center_from_top_left": [
+    535.0,
+    777.5
+   ],
+   "anchored_from_center": [
+    -425.0,
+    -237.5
+   ],
+   "scene": "색 팝업",
+   "name_ko": "갈색",
+   "draw_order": 57,
+   "placeholder": true
+  },
+  {
+   "file": "popup/layer_thumb_bg.png",
+   "px": [
+    124,
+    120
+   ],
+   "size_1080p": [
+    62.0,
+    60.0
+   ],
+   "center_from_top_left": [
+    1396.0,
+    434.0
+   ],
+   "anchored_from_center": [
+    436.0,
+    106.0
+   ],
+   "scene": "레이어 팝업",
+   "draw_order": 60,
+   "placeholder": true
+  },
+  {
+   "file": "popup/drag_grip.png",
+   "px": [
+    64,
+    48
+   ],
+   "size_1080p": [
+    32.0,
+    24.0
+   ],
+   "center_from_top_left": [
+    1665.0,
+    431.0
+   ],
+   "anchored_from_center": [
+    705.0,
+    109.0
+   ],
+   "scene": "레이어 팝업",
+   "draw_order": 61,
+   "placeholder": true
+  },
+  {
+   "file": "popup/insert_line.png",
+   "px": [
+    700,
+    20
+   ],
+   "size_1080p": [
+    350.0,
+    10.0
+   ],
+   "center_from_top_left": [
+    1530.5,
+    601.5
+   ],
+   "anchored_from_center": [
+    570.5,
+    -61.5
+   ],
+   "scene": "레이어 팝업",
+   "draw_order": 62,
+   "placeholder": true
+  },
+  {
+   "file": "cursor/brush_handle.png",
+   "px": [
+    332,
+    556
+   ],
+   "size_1080p": [
+    166.0,
+    278.0
+   ],
+   "center_from_top_left": [
+    755.0,
+    582.0
+   ],
+   "anchored_from_center": [
+    -205.0,
+    -42.0
+   ],
+   "scene": "색 팝업",
+   "draw_order": 63,
+   "placeholder": true
+  },
+  {
+   "file": "cursor/brush_tip_tint.png",
+   "px": [
+    112,
+    144
+   ],
+   "size_1080p": [
+    56.0,
+    72.0
+   ],
+   "center_from_top_left": [
+    822.5,
+    437.5
+   ],
+   "anchored_from_center": [
+    -137.5,
+    102.5
+   ],
+   "scene": "색 팝업",
+   "draw_order": 64,
+   "tint": "#e2504a",
+   "placeholder": true
+  },
+  {
+   "file": "cursor/brush_tip_detail.png",
+   "px": [
+    112,
+    144
+   ],
+   "size_1080p": [
+    56.0,
+    72.0
+   ],
+   "center_from_top_left": [
+    822.5,
+    437.5
+   ],
+   "anchored_from_center": [
+    -137.5,
+    102.5
+   ],
+   "scene": "색 팝업",
+   "draw_order": 65,
+   "placeholder": true
+  },
+  {
+   "file": "cursor/hand_grab.png",
+   "px": [
+    496,
+    388
+   ],
+   "size_1080p": [
+    248.0,
+    194.0
+   ],
+   "center_from_top_left": [
+    1744.0,
+    792.5
+   ],
+   "anchored_from_center": [
+    784.0,
+    -252.5
+   ],
+   "scene": "레이어 팝업",
+   "draw_order": 66,
+   "placeholder": true
+  },
+  {
+   "file": "popup/panel_body.png",
+   "px": [
+    528,
+    448
+   ],
+   "size_1080p": [
+    264.0,
+    224.0
+   ],
+   "scene": "부품(코드로 배치)",
+   "nine_slice_border_px": [
+    96,
+    96,
+    96,
+    96
+   ],
+   "placeholder": true
+  },
+  {
+   "file": "popup/panel_notch_left.png",
+   "px": [
+    92,
+    140
+   ],
+   "size_1080p": [
+    46.0,
+    70.0
+   ],
+   "scene": "부품(코드로 배치)",
+   "placeholder": true
+  },
+  {
+   "file": "popup/panel_notch_right.png",
+   "px": [
+    92,
+    140
+   ],
+   "size_1080p": [
+    46.0,
+    70.0
+   ],
+   "scene": "부품(코드로 배치)",
+   "placeholder": true
+  },
+  {
+   "file": "popup/panel_fold_dash.png",
+   "px": [
+    12,
+    24
+   ],
+   "size_1080p": [
+    6.0,
+    12.0
+   ],
+   "scene": "부품(코드로 배치)",
+   "placeholder": true
+  },
+  {
+   "file": "popup/picture_card.png",
+   "px": [
+    244,
+    320
+   ],
+   "size_1080p": [
+    122.0,
+    160.0
+   ],
+   "scene": "부품(코드로 배치)",
+   "placeholder": true
+  },
+  {
+   "file": "popup/picture_card_selected.png",
+   "px": [
+    244,
+    328
+   ],
+   "size_1080p": [
+    122.0,
+    164.0
+   ],
+   "scene": "부품(코드로 배치)",
+   "placeholder": true
+  },
+  {
+   "file": "popup/row.png",
+   "px": [
+    688,
+    144
+   ],
+   "size_1080p": [
+    344.0,
+    72.0
+   ],
+   "scene": "부품(코드로 배치)",
+   "nine_slice_border_px": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "placeholder": true
+  },
+  {
+   "file": "popup/row_selected.png",
+   "px": [
+    688,
+    144
+   ],
+   "size_1080p": [
+    344.0,
+    72.0
+   ],
+   "scene": "부품(코드로 배치)",
+   "nine_slice_border_px": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "placeholder": true
+  },
+  {
+   "file": "popup/badge_used.png",
+   "px": [
+    204,
+    88
+   ],
+   "size_1080p": [
+    102.0,
+    44.0
+   ],
+   "scene": "부품(코드로 배치)",
+   "nine_slice_border_px": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "placeholder": true
+  },
+  {
+   "file": "popup/notebook_ring.png",
+   "px": [
+    88,
+    44
+   ],
+   "size_1080p": [
+    44.0,
+    22.0
+   ],
+   "scene": "부품(코드로 배치)",
+   "placeholder": true
+  },
+  {
+   "file": "popup/clue_dot.png",
+   "px": [
+    56,
+    56
+   ],
+   "size_1080p": [
+    28.0,
+    28.0
+   ],
+   "scene": "부품(코드로 배치)",
+   "placeholder": true
+  },
+  {
+   "file": "popup/clue_empty_dash.png",
+   "px": [
+    24,
+    12
+   ],
+   "size_1080p": [
+    12.0,
+    6.0
+   ],
+   "scene": "부품(코드로 배치)",
+   "placeholder": true
+  },
+  {
+   "file": "popup/font_block.png",
+   "px": [
+    260,
+    288
+   ],
+   "size_1080p": [
+    130.0,
+    144.0
+   ],
+   "scene": "부품(코드로 배치)",
+   "placeholder": true
+  },
+  {
+   "file": "popup/font_block_selected.png",
+   "px": [
+    252,
+    280
+   ],
+   "size_1080p": [
+    126.0,
+    140.0
+   ],
+   "scene": "부품(코드로 배치)",
+   "placeholder": true
+  },
+  {
+   "file": "client/bubble_body.png",
+   "px": [
+    448,
+    288
+   ],
+   "size_1080p": [
+    224.0,
+    144.0
+   ],
+   "scene": "부품(코드로 배치)",
+   "nine_slice_border_px": [
+    40,
+    40,
+    40,
+    40
+   ],
+   "placeholder": true
+  },
+  {
+   "file": "client/bubble_tail.png",
+   "px": [
+    84,
+    72
+   ],
+   "size_1080p": [
+    42.0,
+    36.0
+   ],
+   "scene": "부품(코드로 배치)",
+   "placeholder": true
+  },
+  {
+   "file": "tools/memo_body.png",
+   "px": [
+    512,
+    428
+   ],
+   "size_1080p": [
+    256.0,
+    214.0
+   ],
+   "scene": "부품(코드로 배치)",
+   "nine_slice_border_px": [
+    40,
+    40,
+    40,
+    40
+   ],
+   "placeholder": true
+  },
+  {
+   "file": "tools/memo_tape.png",
+   "px": [
+    184,
+    80
+   ],
+   "size_1080p": [
+    92.0,
+    40.0
+   ],
+   "scene": "부품(코드로 배치)",
+   "placeholder": true
+  }
+ ],
+ "labels": [
+  {
+   "key": "ui.pictures",
+   "anchor": "left",
+   "x": 22,
+   "y": 326,
+   "rotation_deg_clockwise": -3,
+   "sprite": "ui/label_cream.png"
+  },
+  {
+   "key": "ui.phrases",
+   "anchor": "left",
+   "x": 22,
+   "y": 518,
+   "rotation_deg_clockwise": -2,
+   "sprite": "ui/label_cream.png"
+  },
+  {
+   "key": "ui.colors",
+   "anchor": "left",
+   "x": 84,
+   "y": 744,
+   "rotation_deg_clockwise": -4,
+   "sprite": "ui/label_cream.png"
+  },
+  {
+   "key": "ui.lettering",
+   "anchor": "left",
+   "x": 14,
+   "y": 972,
+   "rotation_deg_clockwise": -2,
+   "sprite": "ui/label_cream.png"
+  },
+  {
+   "key": "ui.layers",
+   "anchor": "right",
+   "x": 1906,
+   "y": 508,
+   "rotation_deg_clockwise": 2,
+   "sprite": "ui/label_cream.png"
+  },
+  {
+   "key": "ui.notebook_count",
+   "anchor": "right",
+   "x": 1906,
+   "y": 752,
+   "rotation_deg_clockwise": -2,
+   "sprite": "ui/label_green.png"
+  },
+  {
+   "key": "ui.check",
+   "anchor": "right",
+   "x": 1682,
+   "y": 1004,
+   "rotation_deg_clockwise": -2,
+   "sprite": "ui/label_cream.png"
+  },
+  {
+   "key": "ui.check_free",
+   "anchor": "right",
+   "x": 1696,
+   "y": 868,
+   "rotation_deg_clockwise": -4,
+   "sprite": "ui/label_yellow.png"
+  },
+  {
+   "key": "q1.client",
+   "anchor": "right",
+   "x": 1812,
+   "y": 322,
+   "rotation_deg_clockwise": -2,
+   "sprite": "ui/label_red.png"
+  }
+ ],
+ "popups": [
+  {
+   "id": "picture",
+   "title_key": "ui.pick_picture",
+   "rect": [
+    186,
+    206,
+    404,
+    236
+   ],
+   "notch_side": "left",
+   "notch_y": 266
+  },
+  {
+   "id": "phrase",
+   "title_key": "ui.pick_phrase",
+   "rect": [
+    186,
+    430,
+    404,
+    266
+   ],
+   "notch_side": "left",
+   "notch_y": 480
+  },
+  {
+   "id": "color",
+   "title_key": "ui.pick_color",
+   "rect": [
+    186,
+    556,
+    400,
+    330
+   ],
+   "notch_side": "left",
+   "notch_y": 721
+  },
+  {
+   "id": "lettering",
+   "title_key": "ui.pick_lettering",
+   "rect": [
+    186,
+    786,
+    404,
+    222
+   ],
+   "notch_side": "left",
+   "notch_y": 896
+  },
+  {
+   "id": "layer",
+   "title_key": "ui.layers",
+   "rect": [
+    1332,
+    360,
+    410,
+    506
+   ],
+   "notch_side": "right",
+   "notch_y": 449
+  },
+  {
+   "id": "notebook",
+   "title_key": "ui.notebook",
+   "rect": [
+    1332,
+    424,
+    410,
+    430
+   ],
+   "notch_side": "right",
+   "notch_y": 664
+  }
+ ],
+ "stretch_rects": {
+  "memo_body": [
+   322,
+   922,
+   230,
+   190
+  ],
+  "bubble_body": [
+   1346,
+   96,
+   200,
+   120
+  ]
+ }
+}

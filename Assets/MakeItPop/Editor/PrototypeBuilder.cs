@@ -14,7 +14,7 @@ namespace MakeItPop.EditorTools
     /// 이미 있는 파일은 건너뛰므로 직접 수정한 씬이나 에셋을 덮어쓰지 않는다.
     /// 처음 상태로 되돌리고 싶은 씬이 있으면 그 씬 파일만 지운 뒤 메뉴를 다시 실행한다.
     /// </summary>
-    public static class PrototypeBuilder
+    public static partial class PrototypeBuilder
     {
         public const string Root = "Assets/MakeItPop";
 
@@ -39,8 +39,10 @@ namespace MakeItPop.EditorTools
             foreach (string folder in new[] { "Data", "Prefabs", "Scenes" })
                 if (!AssetDatabase.IsValidFolder($"{Root}/{folder}")) AssetDatabase.CreateFolder(Root, folder);
 
+            SetUpFontFallback();
             config = PrototypeContent.CreateAll();
             BuildPrefabs();
+            BuildWorkshopPrefabs();
             AssetDatabase.SaveAssets();
 
             BuildScene(SceneFlow.Lobby, BuildLobby);
@@ -57,36 +59,37 @@ namespace MakeItPop.EditorTools
         private static void BuildScene(string name, System.Action<Transform> build)
         {
             string path = ScenePath(name);
-            if (!File.Exists(path))
-            {
-                var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
-
-                var camera = new GameObject("Main Camera", typeof(Camera), typeof(AudioListener)) { tag = "MainCamera" };
-                camera.transform.position = new Vector3(0, 0, -10);
-                camera.GetComponent<Camera>().orthographic = true;
-                camera.GetComponent<Camera>().clearFlags = CameraClearFlags.SolidColor;
-                camera.GetComponent<Camera>().backgroundColor = Background;
-
-                new GameObject("EventSystem", typeof(EventSystem), typeof(InputSystemUIInputModule));
-
-                var canvasObject = new GameObject("Canvas", typeof(Canvas), typeof(CanvasScaler), typeof(GraphicRaycaster));
-                canvasObject.GetComponent<Canvas>().renderMode = RenderMode.ScreenSpaceOverlay;
-                var scaler = canvasObject.GetComponent<CanvasScaler>();
-                scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
-                scaler.referenceResolution = new Vector2(1920, 1080);
-                scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.Expand;
-
-                // 화면 비율이 달라져도 1920x1080 배치를 가운데에 유지한다.
-                RectTransform layout = Rect("Layout", canvasObject.transform);
-                layout.anchorMin = layout.anchorMax = layout.pivot = new Vector2(0.5f, 0.5f);
-                layout.sizeDelta = new Vector2(1920, 1080);
-
-                build(layout);
-                EditorSceneManager.SaveScene(scene, path);
-            }
+            if (!File.Exists(path)) CreateScene(path, build);
             AddToBuildScenes(path);
         }
 
+        private static void CreateScene(string path, System.Action<Transform> build)
+        {
+            var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+
+            var camera = new GameObject("Main Camera", typeof(Camera), typeof(AudioListener)) { tag = "MainCamera" };
+            camera.transform.position = new Vector3(0, 0, -10);
+            camera.GetComponent<Camera>().orthographic = true;
+            camera.GetComponent<Camera>().clearFlags = CameraClearFlags.SolidColor;
+            camera.GetComponent<Camera>().backgroundColor = Background;
+
+            new GameObject("EventSystem", typeof(EventSystem), typeof(InputSystemUIInputModule));
+
+            var canvasObject = new GameObject("Canvas", typeof(Canvas), typeof(CanvasScaler), typeof(GraphicRaycaster));
+            canvasObject.GetComponent<Canvas>().renderMode = RenderMode.ScreenSpaceOverlay;
+            var scaler = canvasObject.GetComponent<CanvasScaler>();
+            scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
+            scaler.referenceResolution = new Vector2(1920, 1080);
+            scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.Expand;
+
+            // 화면 비율이 달라져도 1920x1080 배치를 가운데에 유지한다.
+            RectTransform layout = Rect("Layout", canvasObject.transform);
+            layout.anchorMin = layout.anchorMax = layout.pivot = new Vector2(0.5f, 0.5f);
+            layout.sizeDelta = new Vector2(1920, 1080);
+
+            build(layout);
+            EditorSceneManager.SaveScene(scene, path);
+        }
         /// <summary>기존 목록은 그대로 두고 뒤에 추가만 한다.</summary>
         private static void AddToBuildScenes(string path)
         {
@@ -114,51 +117,6 @@ namespace MakeItPop.EditorTools
             GameObject saved = PrefabUtility.SaveAsPrefabAsset(temp, path);
             Object.DestroyImmediate(temp);
             return saved;
-        }
-
-        private static GameObject CreatePosterItem()
-        {
-            RectTransform root = Rect("PosterItem", null);
-            TopLeft(root, 0, 0, 100, 100);
-            var picture = root.gameObject.AddComponent<Image>();
-
-            Text label = Label(root, "Label", 0, 0, 0, 0, 20, TextAnchor.MiddleCenter);
-            Stretch(label.rectTransform);
-            label.resizeTextForBestFit = true;
-            label.resizeTextMinSize = 1;
-            label.resizeTextMaxSize = 120;
-            // Truncate여야 글자 크기가 상자의 높이에도 맞춰진다.
-            label.verticalOverflow = VerticalWrapMode.Truncate;
-
-            RectTransform frame = Rect("SelectionFrame", root);
-            Stretch(frame);
-            FrameLine(frame, "Top", new Vector2(0, 1), new Vector2(1, 1), new Vector2(0, 3));
-            FrameLine(frame, "Bottom", new Vector2(0, 0), new Vector2(1, 0), new Vector2(0, 3));
-            FrameLine(frame, "Left", new Vector2(0, 0), new Vector2(0, 1), new Vector2(3, 0));
-            FrameLine(frame, "Right", new Vector2(1, 0), new Vector2(1, 1), new Vector2(3, 0));
-
-            RectTransform handle = Rect("ResizeHandle", frame);
-            handle.anchorMin = handle.anchorMax = new Vector2(1, 0);
-            handle.sizeDelta = new Vector2(24, 24);
-            handle.gameObject.AddComponent<Image>().color = AccentColor;
-
-            var view = root.gameObject.AddComponent<PosterItemView>();
-            Assign(view, "picture", picture);
-            Assign(view, "label", label);
-            Assign(view, "selectionFrame", frame.gameObject);
-            Assign(view, "resizeHandle", handle);
-            return root.gameObject;
-        }
-
-        private static void FrameLine(Transform parent, string name, Vector2 min, Vector2 max, Vector2 size)
-        {
-            RectTransform line = Rect(name, parent);
-            line.anchorMin = min;
-            line.anchorMax = max;
-            line.sizeDelta = size;
-            var image = line.gameObject.AddComponent<Image>();
-            image.color = AccentColor;
-            image.raycastTarget = false;
         }
 
         private static GameObject CreatePerson()
@@ -233,63 +191,6 @@ namespace MakeItPop.EditorTools
             Assign(controller, "clueCountText", count);
             Assign(controller, "notebookText", notes);
             Assign(controller, "startWorkButton", start);
-        }
-
-        private static void BuildWorkshop(Transform root)
-        {
-            // 왼쪽: 도구
-            RectTransform tools = Panel(root, "ToolPanel", 40, 40, 580, 1000);
-            Label(tools, "PictureHeader", 25, 15, 530, 40, 24, TextAnchor.MiddleLeft, "그림");
-            Transform pictures = List(tools, "PictureList", 25, 60, 530, 60, 170, 56);
-            Label(tools, "PhraseHeader", 25, 135, 530, 40, 24, TextAnchor.MiddleLeft, "문구");
-            Transform phrases = List(tools, "PhraseList", 25, 180, 530, 130, 260, 56);
-            Label(tools, "ColorHeader", 25, 325, 530, 40, 24, TextAnchor.MiddleLeft, "색");
-            Transform colors = List(tools, "ColorList", 25, 370, 530, 130, 98, 56);
-            Label(tools, "FontHeader", 25, 515, 530, 40, 24, TextAnchor.MiddleLeft, "글씨체 (문구에만 적용)");
-            Transform fonts = List(tools, "FontList", 25, 560, 530, 60, 170, 56);
-            Text selection = Label(tools, "SelectionText", 25, 650, 530, 90, 26, TextAnchor.MiddleLeft);
-            TextButton delete = Button(tools, "DeleteButton", 25, 750, 530, 64);
-            Label(tools, "Help", 25, 835, 530, 150, 21, TextAnchor.UpperLeft,
-                "끌어서 이동, 노란 손잡이를 끌어 크기 조절\n방향키: 한 칸 이동\nShift + 방향키: 크기 조절\nDelete: 지우기");
-
-            // 가운데: 벽보 (한 칸 34픽셀)
-            PosterView poster = Poster(root, 660, 74, 680, 952);
-
-            // 오른쪽: 의뢰와 제출
-            RectTransform info = Panel(root, "InfoPanel", 1380, 40, 500, 1000);
-            Text timerText = Label(info, "TimerText", 25, 15, 450, 60, 38, TextAnchor.MiddleCenter);
-            Text request = Label(info, "RequestText", 25, 80, 450, 80, 24, TextAnchor.MiddleLeft);
-            Image portrait = Panel(info, "Portrait", 25, 170, 130, 130).GetComponent<Image>();
-            Text face = Label(portrait.transform, "Face", 0, 0, 130, 130, 34, TextAnchor.MiddleCenter);
-            Text speech = Label(info, "SpeechText", 175, 170, 300, 130, 25, TextAnchor.MiddleLeft);
-            Label(info, "NotebookHeader", 25, 315, 450, 40, 24, TextAnchor.MiddleLeft, "단서 수첩");
-            Text notes = Label(info, "Notes", 25, 360, 450, 330, 22, TextAnchor.UpperLeft);
-            Text checkResult = Label(info, "CheckText", 25, 700, 450, 50, 28, TextAnchor.MiddleCenter);
-            TextButton check = Button(info, "CheckButton", 25, 760, 450, 90);
-            TextButton submit = Button(info, "SubmitButton", 25, 870, 450, 100, AccentColor);
-
-            var controller = Controller<WorkshopController>();
-            var timer = controller.gameObject.AddComponent<DeadlineTimer>();
-            Assign(timer, "timerText", timerText);
-            var reaction = controller.gameObject.AddComponent<ClientReaction>();
-            Assign(reaction, "portrait", portrait);
-            Assign(reaction, "faceText", face);
-            Assign(reaction, "speechText", speech);
-
-            Assign(controller, "poster", poster);
-            Assign(controller, "timer", timer);
-            Assign(controller, "reaction", reaction);
-            Assign(controller, "pictureList", pictures);
-            Assign(controller, "phraseList", phrases);
-            Assign(controller, "colorList", colors);
-            Assign(controller, "fontList", fonts);
-            Assign(controller, "selectionText", selection);
-            Assign(controller, "deleteButton", delete);
-            Assign(controller, "requestText", request);
-            Assign(controller, "notebookText", notes);
-            Assign(controller, "checkButton", check);
-            Assign(controller, "checkText", checkResult);
-            Assign(controller, "submitButton", submit);
         }
 
         private static void BuildResult(Transform root)
@@ -402,7 +303,7 @@ namespace MakeItPop.EditorTools
             RectTransform rect = Rect(name, parent);
             TopLeft(rect, x, y, w, h);
             var text = rect.gameObject.AddComponent<Text>();
-            text.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
+            text.font = SansFont;
             text.fontSize = size;
             text.alignment = anchor;
             text.color = TextColor;

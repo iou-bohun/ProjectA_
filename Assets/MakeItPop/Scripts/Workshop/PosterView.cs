@@ -29,6 +29,8 @@ namespace MakeItPop
 
         public bool Editable { get; private set; }
         public PosterItem Selected { get; private set; }
+        public PosterDesign Design => design;
+        public int MinItemSize => config.minItemSize;
         public Vector2Int GridSize => new Vector2Int(design.width, design.height);
 
         private Vector2 CellSize => new Vector2(paper.rect.width / design.width, paper.rect.height / design.height);
@@ -72,6 +74,16 @@ namespace MakeItPop
             Selected = item;
             foreach (PosterItemView view in views) view.SetSelected(Editable && view.Item == item);
             SelectionChanged?.Invoke(item);
+        }
+
+        /// <summary>항목의 겹치는 순서를 바꾼다. 번호가 클수록 앞에 보인다.</summary>
+        public void MoveToOrder(PosterItem item, int order)
+        {
+            design.items.Remove(item);
+            design.items.Insert(Mathf.Clamp(order, 0, design.items.Count), item);
+            for (int i = 0; i < design.items.Count; i++)
+                views.Find(v => v.Item == design.items[i]).transform.SetSiblingIndex(i);
+            DesignChanged?.Invoke();
         }
 
         /// <summary>항목의 위치와 크기를 바꾼다. 벽보 밖으로는 나가지 않는다.</summary>

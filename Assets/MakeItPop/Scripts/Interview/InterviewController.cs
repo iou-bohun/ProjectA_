@@ -32,7 +32,7 @@ namespace MakeItPop
             session = GameSession.Get(config);
             CommissionData commission = session.CurrentCommission;
 
-            clientText.text = $"{commission.clientJob} {commission.clientName}\n“{commission.requestLine}”";
+            clientText.text = $"{commission.clientJob} {config.GetText(commission.clientNameKey)}\n“{config.GetText(commission.requestKey)}”";
             clientPortrait.color = commission.clientColor;
             dialogueText.text = "궁금한 것을 눌러 조사해 보세요.";
 

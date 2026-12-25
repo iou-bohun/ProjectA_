@@ -1,0 +1,109 @@
+﻿key,ko,en_테스트용,구분,글꼴,글자크기_1080p,최대너비_1080p,최대줄수,비고
+ui.pictures,그림,Pictures,UI,명조,26,190,1,이름표. 왼쪽 정렬로 늘어남
+ui.phrases,문구,Phrases,UI,명조,26,190,1,이름표
+ui.colors,색,Colors,UI,명조,26,190,1,이름표
+ui.lettering,글씨체,Lettering,UI,명조,26,190,1,이름표
+ui.layers,레이어,Layers,UI,명조,26,260,1,이름표. 오른쪽 정렬로 늘어남
+ui.notebook,단서 수첩,Clue Notebook,UI,명조,26,260,1,이름표. 뒤에 개수가 붙음
+ui.notebook_count,단서 수첩 {found}/{total},Clue Notebook {found}/{total},UI,명조,26,300,1,숫자는 변수. 어순이 바뀔 수 있음
+ui.check,중간 채점,Check Progress,UI,명조,26,190,1,이름표
+ui.check_free,첫 1회 무료,First one free,UI,명조,26,190,1,이름표
+ui.submit,제출,Submit,UI,굵은,60,140,1,인장 안쪽. 자동 크기 필수
+ui.deadline,마감까지,Time left,UI,명조,28,150,1,시계판
+ui.controls,조작,Controls,UI,명조,28,200,1,메모지 제목
+ui.controls_move,끌기  옮기기,Drag: move,UI,명조,23,200,1,메모지
+ui.controls_resize,모서리  크기,Corner: resize,UI,명조,23,200,1,메모지
+ui.controls_delete,Delete  지우기,Delete: erase,UI,명조,23,200,1,메모지. 키 이름은 변수로
+ui.pick_picture,그림 고르기,Pick a picture,UI,명조,26,330,1,팝업 제목
+ui.pick_phrase,문구 고르기,Pick a phrase,UI,명조,26,330,1,팝업 제목
+ui.pick_color,색 고르기,Pick a color,UI,명조,26,330,1,팝업 제목
+ui.pick_lettering,글씨체 고르기,Pick lettering,UI,명조,26,330,1,팝업 제목
+ui.layer_hint,위에 있을수록 앞에 놓입니다,Higher rows sit in front,UI,명조,22,330,2,레이어 팝업 아래
+ui.placed,사용 중,In use,UI,명조,20,90,1,"이미 놓은 그림, 문구 표시"
+ui.clue_unknown,아직 모르는 단서,Not found yet,UI,명조,22,300,1,빈 단서 칸
+ui.sample_glyph,가,Aa,UI,(고른 글씨체),64,84,1,언어별 견본 글자
+font.regular,보통,Plain,UI,명조,22,104,1,글씨체 이름
+font.serif,명조,Serif,UI,명조,22,104,1,글씨체 이름
+font.heavy,굵은,Heavy,UI,명조,22,104,1,글씨체 이름
+color.black,검정,Black,UI,명조,22,64,1,색 이름
+color.white,하양,White,UI,명조,22,64,1,색 이름
+color.red,빨강,Red,UI,명조,22,64,1,색 이름
+color.orange,주황,Orange,UI,명조,22,64,1,색 이름
+color.yellow,노랑,Yellow,UI,명조,22,64,1,색 이름
+color.green,초록,Green,UI,명조,22,64,1,색 이름
+color.blue,파랑,Blue,UI,명조,22,64,1,색 이름
+color.purple,보라,Purple,UI,명조,22,64,1,색 이름
+color.gold,금색,Gold,UI,명조,22,64,1,색 이름
+color.brown,갈색,Brown,UI,명조,22,64,1,색 이름
+q1.client,오븐자,Ovenja,의뢰 내용,명조,26,260,1,인물 이름
+q1.react_worried,"음, 조금 허전한데…","Hmm, it feels a little empty…",의뢰 내용,명조,30,176,3,말풍선. 임시 대사
+q1.pic_bread,빵,Bread,의뢰 내용,명조,22,98,2,그림 이름
+q1.pic_dragon,화덕 용,Oven dragon,의뢰 내용,명조,22,98,2,그림 이름
+q1.pic_flags,축제 깃발,Festival flags,의뢰 내용,명조,22,98,2,그림 이름
+q1.phrase_shop,용 화덕 빵집,Dragon Oven Bakery,벽보 문구,(고른 글씨체),,,1,벽보에 놓는 문구
+q1.phrase_fresh,갓 구운 빵!,Fresh Bread!,벽보 문구,(고른 글씨체),,,1,벽보에 놓는 문구
+q1.phrase_fire,용의 불로 구웠습니다,Baked with dragon fire,벽보 문구,(고른 글씨체),,,1,벽보에 놓는 문구
+q1.clue_props,소품이 모두 알록달록하다,Every prop is a riot of color,의뢰 내용,명조,23,300,2,단서
+q1.clue_wall,벽을 채운 커다란 빵 그림,A huge bread painting fills the wall,의뢰 내용,명조,23,300,2,단서
+q1.clue_rumor,“파란 빵은 식욕이 떨어진다”는 소문,Rumor: “blue bread kills the appetite”,의뢰 내용,명조,23,300,2,단서
+ui.submit_confirm,한 번 더!,Sure?,UI,굵은,60,140,1,제출을 한 번 누른 뒤의 확인
+ui.check_cost,보수 -{percent}%,Pay -{percent}%,UI,명조,26,190,1,무료 채점을 다 쓴 뒤의 비용
+ui.check_result,{total}개 중 {count}개 충족,{count} of {total} met,UI,명조,26,260,1,중간 채점 결과. 어순이 바뀔 수 있음
+ui.check_reward,현재 보수 {percent}%,Current pay {percent}%,UI,명조,26,260,1,유료 채점 뒤 남은 보수
+ui.react_idle,흠…,Hmm…,UI,명조,30,176,3,바뀐 조건이 없을 때의 기본 반응
+q1.request,더 팝하게 해주세요!,,의뢰 내용,명조,30,176,3,의뢰의 말
+q1.clue_festival,색이 잔뜩 들어간 축제 깃발을 좋아했다,,의뢰 내용,명조,23,300,2,단서
+q1.clue_bluemoon,옆 마을의 푸른 빵은 사흘 만에 사라졌다,,의뢰 내용,명조,23,300,2,단서
+q1.good_colors,"와, 신난다!",,의뢰 내용,명조,30,176,3,말풍선
+q1.bad_colors,"어라, 좀 심심해졌는데요?",,의뢰 내용,명조,30,176,3,말풍선
+q1.good_bread,벌써 배고파져요!,,의뢰 내용,명조,30,176,3,말풍선
+q1.bad_bread,주인공이 어디 갔죠?,,의뢰 내용,명조,30,176,3,말풍선
+q1.good_noblue,"음, 먹음직스러워요.",,의뢰 내용,명조,30,176,3,말풍선
+q1.bad_noblue,으… 갑자기 입맛이 없네요.,,의뢰 내용,명조,30,176,3,말풍선
+q2.client,강근육,,의뢰 내용,명조,26,260,1,인물 이름
+q2.request,"고급스럽게, 근데 세게!",,의뢰 내용,명조,30,176,3,의뢰의 말
+q2.pic_knight,용기사,,의뢰 내용,명조,22,98,2,그림 이름
+q2.pic_dragon,훈련용 용,,의뢰 내용,명조,22,98,2,그림 이름
+q2.pic_dumbbell,무쇠 아령,,의뢰 내용,명조,22,98,2,그림 이름
+q2.phrase_gym,용기사 훈련장,,벽보 문구,(고른 글씨체),,,1,벽보에 놓는 문구
+q2.phrase_free,첫 수련 무료,,벽보 문구,(고른 글씨체),,,1,벽보에 놓는 문구
+q2.phrase_strong,근육은 배신하지 않는다,,벽보 문구,(고른 글씨체),,,1,벽보에 놓는 문구
+q2.phrase_noble,품격 있는 단련,,벽보 문구,(고른 글씨체),,,1,벽보에 놓는 문구
+q2.clue_armor,갑옷과 용 안장은 검정과 금색뿐이다,,의뢰 내용,명조,23,300,2,단서
+q2.clue_slogan,벽의 구호는 모두 굵은 글씨다,,의뢰 내용,명조,23,300,2,단서
+q2.clue_portrait,초상화 속 인물은 늘 오른쪽 얼굴만 보인다,,의뢰 내용,명조,23,300,2,단서
+q2.clue_side,사람이 서는 자리는 오른쪽이라고 했다,,의뢰 내용,명조,23,300,2,단서
+q2.clue_rival,경쟁 훈련장이 무료 행사로 붐빈다,,의뢰 내용,명조,23,300,2,단서
+q2.clue_free,공짜로 보여 주면 된다고 중얼거렸다고 한다,,의뢰 내용,명조,23,300,2,단서
+q2.good_colors,절제된 멋이군.,,의뢰 내용,명조,30,176,3,말풍선
+q2.bad_colors,서커스단이 왔나?,,의뢰 내용,명조,30,176,3,말풍선
+q2.good_font,글씨에 근육이 붙었어!,,의뢰 내용,명조,30,176,3,말풍선
+q2.bad_font,글씨가 밥을 굶었나?,,의뢰 내용,명조,30,176,3,말풍선
+q2.good_free,이러면 저쪽에 안 지지!,,의뢰 내용,명조,30,176,3,말풍선
+q2.bad_free,건너편으로 다 가겠군…,,의뢰 내용,명조,30,176,3,말풍선
+q2.good_right,"그래, 거기가 내 자리야!",,의뢰 내용,명조,30,176,3,말풍선
+q2.bad_right,거긴 용 날개에 맞는 자리인데.,,의뢰 내용,명조,30,176,3,말풍선
+q3.client,고요한,,의뢰 내용,명조,26,260,1,인물 이름
+q3.request,그냥… 알아서 해주세요.,,의뢰 내용,명조,30,176,3,의뢰의 말
+q3.pic_relic,유물 항아리,,의뢰 내용,명조,22,98,2,그림 이름
+q3.pic_candle,마법 촛대,,의뢰 내용,명조,22,98,2,그림 이름
+q3.pic_scroll,두루마리,,의뢰 내용,명조,22,98,2,그림 이름
+q3.phrase_shop,고요한 유물점,,벽보 문구,(고른 글씨체),,,1,벽보에 놓는 문구
+q3.phrase_silence,오래된 것은 말이 없다,,벽보 문구,(고른 글씨체),,,1,벽보에 놓는 문구
+q3.phrase_sale,전 품목 할인,,벽보 문구,(고른 글씨체),,,1,벽보에 놓는 문구
+q3.phrase_visit,조용히 들러 주세요,,벽보 문구,(고른 글씨체),,,1,벽보에 놓는 문구
+q3.clue_empty,넓은 진열장에 유물이 하나뿐이다,,의뢰 내용,명조,23,300,2,단서
+q3.clue_red,두루마리의 빨간 인장만 가려져 있다,,의뢰 내용,명조,23,300,2,단서
+q3.clue_candle,촛대가 양쪽에 똑같이 짝을 맞춰 서 있다,,의뢰 내용,명조,23,300,2,단서
+q3.clue_sign,가게 이름패는 돋보기로 봐야 읽힌다,,의뢰 내용,명조,23,300,2,단서
+q3.clue_sale,값을 깎는 손님은 돌려보낸다고 한다,,의뢰 내용,명조,23,300,2,단서
+q3.good_empty,…숨 쉴 틈이 있네요.,,의뢰 내용,명조,30,176,3,말풍선
+q3.bad_empty,…답답합니다.,,의뢰 내용,명조,30,176,3,말풍선
+q3.good_nored,…눈이 편합니다.,,의뢰 내용,명조,30,176,3,말풍선
+q3.bad_nored,…그 색은 좀.,,의뢰 내용,명조,30,176,3,말풍선
+q3.good_symmetry,…가지런하군요.,,의뢰 내용,명조,30,176,3,말풍선
+q3.bad_symmetry,…기울어 보입니다.,,의뢰 내용,명조,30,176,3,말풍선
+q3.good_nosale,…품위가 있네요.,,의뢰 내용,명조,30,176,3,말풍선
+q3.bad_nosale,…돌아가 주시겠어요?,,의뢰 내용,명조,30,176,3,말풍선
+q3.good_small,…그 정도면 충분합니다.,,의뢰 내용,명조,30,176,3,말풍선
+q3.bad_small,…이름이 너무 시끄럽습니다.,,의뢰 내용,명조,30,176,3,말풍선

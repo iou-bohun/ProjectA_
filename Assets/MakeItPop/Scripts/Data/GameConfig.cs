@@ -9,38 +9,38 @@ namespace MakeItPop
     public class ColorOption
     {
         public string id;
-        public string label;
+        [Tooltip("이름의 문구 key")]
+        public string labelKey;
         public Color color = Color.white;
+        [Tooltip("색 고르기 팝업의 물감통 그림")]
+        public Sprite potSprite;
         [Tooltip("색 개수를 셀 때 포함할지 여부 (흰색·검은색 기준이 바뀌면 여기서 조정)")]
         public bool countsAsColor = true;
     }
 
-    /// <summary>글씨체 하나. 프로토타입에서는 PC에 설치된 글꼴을 불러와 쓴다.</summary>
+    /// <summary>벽보 문구에 쓰는 글씨체 하나.</summary>
     [Serializable]
     public class FontOption
     {
         public string id;
-        public string label;
-        [Tooltip("앞에서부터 설치된 글꼴을 찾는다")]
-        public string[] osFontNames;
+        [Tooltip("이름의 문구 key")]
+        public string labelKey;
+        public Font font;
         public FontStyle style = FontStyle.Normal;
         [Tooltip("숫자가 클수록 굵다. '가장 굵은 글씨체' 조건에 쓴다")]
         public int weight = 1;
-
-        [NonSerialized] private Font cachedFont;
-
-        public Font GetFont()
-        {
-            if (cachedFont == null)
-                cachedFont = Font.CreateDynamicFontFromOSFont(osFontNames, 32);
-            return cachedFont;
-        }
     }
 
     /// <summary>게임 전체의 밸런스와 공용 설정. GameConfig 에셋을 선택해 Inspector에서 수정한다.</summary>
     [CreateAssetMenu(menuName = "Make It Pop/게임 설정", fileName = "GameConfig")]
     public class GameConfig : ScriptableObject
     {
+        [Header("글자")]
+        [Tooltip("다국어 문구 표")]
+        public TextAsset stringTable;
+        [Tooltip("보여 줄 언어. 표의 첫 줄에서 이 이름으로 시작하는 열을 쓴다 (ko, en)")]
+        public string language = "ko";
+
         [Header("작업대 격자")]
         public int gridWidth = 20;
         public int gridHeight = 28;
@@ -67,6 +67,28 @@ namespace MakeItPop
         [Header("콘텐츠 (의뢰는 진행 순서대로)")]
         public List<CommissionData> commissions = new List<CommissionData>();
         public List<UpgradeData> upgrades = new List<UpgradeData>();
+
+        [NonSerialized] private StringTable strings;
+
+        /// <summary>문구 표에서 key에 해당하는 글을 지금 언어로 가져온다.</summary>
+        public string GetText(string key)
+        {
+            if (strings == null || strings.Language != language) strings = new StringTable(stringTable.text, language);
+            return strings.Get(key);
+        }
+
+        /// <summary>글 속의 {이름}을 값으로 바꾼다. 언어마다 어순이 달라도 되도록 이어 붙이지 않는다.</summary>
+        public string GetText(string key, params (string name, object value)[] values)
+        {
+            string text = GetText(key);
+            foreach ((string name, object value) in values) text = text.Replace("{" + name + "}", value.ToString());
+            return text;
+        }
+
+        /// <summary>문구 표나 언어를 바꾼 뒤 부르면 다시 읽는다.</summary>
+        public void ReloadStrings() => strings = null;
+
+        private void OnValidate() => ReloadStrings();
 
         public ColorOption FindColor(string id) => colors.Find(c => c.id == id);
         public FontOption FindFont(string id) => fonts.Find(f => f.id == id);

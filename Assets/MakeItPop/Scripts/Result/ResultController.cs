@@ -125,7 +125,7 @@ namespace MakeItPop
             string comment = rate >= 1f ? "“바로 이거예요! 제가 원하던 거!”"
                 : rate >= 0.5f ? "“음… 나쁘진 않은데, 뭔가 아쉽네요.”"
                 : "“이건 제가 말한 게 아닌데요…”";
-            return $"손님 {Mathf.RoundToInt(rate * 100f)}명이 벽보를 보고 찾아왔다\n{result.commission.clientName}: {comment}";
+            return $"손님 {Mathf.RoundToInt(rate * 100f)}명이 벽보를 보고 찾아왔다\n{config.GetText(result.commission.clientNameKey)}: {comment}";
         }
 
         private string BuildRewardText()

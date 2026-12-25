@@ -151,7 +151,34 @@ namespace MakeItPop.Tests
         public void EveryCommission_HasEnoughClues()
         {
             foreach (CommissionData c in config.commissions)
-                Assert.GreaterOrEqual(c.TotalClueCount, c.conditions.Count, c.clientName);
+                Assert.GreaterOrEqual(c.TotalClueCount, c.conditions.Count, c.id);
+        }
+
+        /// <summary>의뢰와 설정에 적힌 문구 key가 모두 표에 있고, 글꼴과 그림이 연결되어 있어야 한다.</summary>
+        [Test]
+        public void EveryTextKey_ExistsInStringTable()
+        {
+            var table = new StringTable(config.stringTable.text, "ko");
+            var keys = new System.Collections.Generic.List<string>();
+            foreach (ColorOption c in config.colors) { keys.Add(c.labelKey); Assert.IsNotNull(c.potSprite, c.id); }
+            foreach (FontOption f in config.fonts) { keys.Add(f.labelKey); Assert.IsNotNull(f.font, f.id); }
+            foreach (CommissionData c in config.commissions)
+            {
+                keys.AddRange(new[] { c.clientNameKey, c.requestKey, c.idleReactionKey });
+                foreach (PictureOption p in c.pictures) keys.Add(p.labelKey);
+                foreach (PhraseOption p in c.phrases) keys.Add(p.textKey);
+                foreach (InterviewEntry e in c.interviewEntries) if (e.HasClue) keys.Add(e.clueKey);
+                foreach (DesignCondition d in c.conditions) { keys.Add(d.goodReactionKey); keys.Add(d.badReactionKey); }
+            }
+            foreach (string key in keys) Assert.IsTrue(table.Has(key), $"문구 표에 없는 key: {key}");
+        }
+
+        [Test]
+        public void StringTable_ReadsQuotes_AndFallsBackToKorean()
+        {
+            var table = new StringTable("key,ko,en_테스트용\na,\"음, 좋아\",\"Say \"\"hi\"\"\"\nb,한국어만,", "en");
+            Assert.AreEqual("Say \"hi\"", table.Get("a"));
+            Assert.AreEqual("한국어만", table.Get("b"), "번역이 없으면 한국어를 보여야 한다");
         }
     }
 }
