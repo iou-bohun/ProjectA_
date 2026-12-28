@@ -1,0 +1,248 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fd7b6b8c18193a4f9aee0dba1922089, type: 3}
+  m_Name: Interview_01_Bakery
+  m_EditorClassIdentifier: MakeItPop::MakeItPop.InterviewScreenData
+  titleKey: q1.title
+  shopPrefab: {fileID: 975537014182304048, guid: a3a8ddc8bf3ffb14f92c204b79d01c7f, type: 3}
+  marginColor: {r: 0.13725491, g: 0.3529412, b: 0.34117648, a: 1}
+  me:
+    id: designer
+    nameKey: q1.name_designer
+    prefab: {fileID: 7576811517671444218, guid: 38a28e7445ce85440ab84ea8160a240f, type: 3}
+  people:
+  - id: ovenja
+    nameKey: q1.client
+    prefab: {fileID: 7759330311127677934, guid: e0a3d8cb8aaef284381b63705bcd4910, type: 3}
+  - id: herald
+    nameKey: q1.name_herald
+    prefab: {fileID: 1648380849401279839, guid: 05387ff4c9d056a4f937a12c4d3a63aa, type: 3}
+  - id: villager
+    nameKey: q1.name_neighbor
+    prefab: {fileID: 3573215559091059120, guid: 30c30b3391ede5e49a060f8d4b49e8f7, type: 3}
+  talks:
+  - id: owner
+    personId: ovenja
+    item: {fileID: 0}
+    itemOnCard: 1
+    lines:
+    - byMe: 0
+      face: 1
+      textKey: q1.talk_owner
+      entry: -1
+      usePressText: 0
+      clueEntry: -1
+    choices:
+    - labelKey: 
+      entry: 3
+      nextTalkId: pop
+    - labelKey: 
+      entry: 4
+      nextTalkId: brag
+    - labelKey: ui.talk_end
+      entry: -1
+      nextTalkId: 
+    nextTalkId: 
+  - id: again
+    personId: ovenja
+    item: {fileID: 0}
+    itemOnCard: 1
+    lines:
+    - byMe: 0
+      face: 2
+      textKey: q1.talk_again
+      entry: -1
+      usePressText: 0
+      clueEntry: -1
+    choices:
+    - labelKey: 
+      entry: 3
+      nextTalkId: pop
+    - labelKey: 
+      entry: 4
+      nextTalkId: brag
+    - labelKey: ui.talk_end
+      entry: -1
+      nextTalkId: 
+    nextTalkId: 
+  - id: pop
+    personId: ovenja
+    item: {fileID: 0}
+    itemOnCard: 1
+    lines:
+    - byMe: 0
+      face: 3
+      textKey: 
+      entry: 3
+      usePressText: 0
+      clueEntry: -1
+    choices:
+    - labelKey: ui.press
+      entry: -1
+      nextTalkId: press
+    - labelKey: ui.talk_other
+      entry: -1
+      nextTalkId: again
+    nextTalkId: 
+  - id: press
+    personId: ovenja
+    item: {fileID: 0}
+    itemOnCard: 1
+    lines:
+    - byMe: 1
+      face: 5
+      textKey: q1.talk_press
+      entry: -1
+      usePressText: 0
+      clueEntry: -1
+    - byMe: 0
+      face: 3
+      textKey: 
+      entry: 3
+      usePressText: 1
+      clueEntry: 3
+    choices: []
+    nextTalkId: again
+  - id: brag
+    personId: ovenja
+    item: {fileID: 0}
+    itemOnCard: 1
+    lines:
+    - byMe: 0
+      face: 2
+      textKey: 
+      entry: 4
+      usePressText: 0
+      clueEntry: -1
+    choices: []
+    nextTalkId: again
+  - id: painting
+    personId: ovenja
+    item: {fileID: 21300000, guid: f63f8df75878b5c4d97230df2c661246, type: 3}
+    itemOnCard: 0
+    lines:
+    - byMe: 1
+      face: 5
+      textKey: 
+      entry: 0
+      usePressText: 0
+      clueEntry: -1
+    - byMe: 0
+      face: 3
+      textKey: q1.talk_painting
+      entry: -1
+      usePressText: 0
+      clueEntry: 0
+    choices: []
+    nextTalkId: 
+  - id: props
+    personId: ovenja
+    item: {fileID: 21300000, guid: 080d74f714d2f5d4289050de38f01c8e, type: 3}
+    itemOnCard: 1
+    lines:
+    - byMe: 1
+      face: 5
+      textKey: 
+      entry: 1
+      usePressText: 0
+      clueEntry: -1
+    - byMe: 0
+      face: 2
+      textKey: q1.talk_props
+      entry: -1
+      usePressText: 0
+      clueEntry: 1
+    choices: []
+    nextTalkId: 
+  - id: oven
+    personId: ovenja
+    item: {fileID: 21300000, guid: f873df63bc9c49640899b0df63631b09, type: 3}
+    itemOnCard: 1
+    lines:
+    - byMe: 1
+      face: 0
+      textKey: 
+      entry: 2
+      usePressText: 0
+      clueEntry: -1
+    - byMe: 0
+      face: 1
+      textKey: q1.talk_oven
+      entry: -1
+      usePressText: 0
+      clueEntry: -1
+    choices: []
+    nextTalkId: 
+  - id: news
+    personId: herald
+    item: {fileID: 21300000, guid: 7883c170f6d146b4193a2e7f124b43a4, type: 3}
+    itemOnCard: 0
+    lines:
+    - byMe: 1
+      face: 0
+      textKey: q1.talk_news
+      entry: -1
+      usePressText: 0
+      clueEntry: -1
+    - byMe: 0
+      face: 0
+      textKey: 
+      entry: 5
+      usePressText: 0
+      clueEntry: 5
+    choices: []
+    nextTalkId: 
+  - id: rumor
+    personId: villager
+    item: {fileID: 0}
+    itemOnCard: 1
+    lines:
+    - byMe: 1
+      face: 5
+      textKey: q1.talk_rumor
+      entry: -1
+      usePressText: 0
+      clueEntry: -1
+    - byMe: 0
+      face: 0
+      textKey: 
+      entry: 6
+      usePressText: 0
+      clueEntry: 6
+    choices: []
+    nextTalkId: 
+  - id: sacks
+    personId: 
+    item: {fileID: 21300000, guid: bb23a4612f9c1ee4c94c7dc22d1cab03, type: 3}
+    itemOnCard: 1
+    lines:
+    - byMe: 1
+      face: 0
+      textKey: q1.talk_sacks
+      entry: -1
+      usePressText: 0
+      clueEntry: -1
+    choices: []
+    nextTalkId: 
+  - id: bread
+    personId: 
+    item: {fileID: 21300000, guid: 16a3aaa612c584f488859c01fd8dab95, type: 3}
+    itemOnCard: 1
+    lines:
+    - byMe: 1
+      face: 0
+      textKey: q1.talk_bread
+      entry: -1
+      usePressText: 0
+      clueEntry: -1
+    choices: []
+    nextTalkId: 

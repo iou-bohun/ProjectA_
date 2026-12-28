@@ -3,11 +3,20 @@ using UnityEngine.UI;
 
 namespace MakeItPop
 {
-    /// <summary>인터뷰. 네 곳(배경, 클라이언트, 전령, 소문)을 조사해 단서를 모은다. 마감 시계는 흐르지 않는다.</summary>
+    /// <summary>
+    /// 인터뷰. 네 곳(배경, 클라이언트, 전령, 소문)을 조사해 단서를 모은다. 마감 시계는 흐르지 않는다.
+    /// 의뢰에 그림 화면이 있으면 그쪽에 맡기고, 없으면 여기의 버튼 화면으로 진행한다.
+    /// </summary>
     public class InterviewController : MonoBehaviour
     {
         [SerializeField] private GameConfig config;
         [SerializeField] private TextButton buttonPrefab;
+
+        [Header("화면 고르기")]
+        [Tooltip("그림이 없는 의뢰에 쓰는 버튼 화면")]
+        [SerializeField] private GameObject buttonView;
+        [Tooltip("그림이 있는 의뢰에 쓰는 화면")]
+        [SerializeField] private IllustratedInterview illustratedView;
 
         [Header("클라이언트")]
         [SerializeField] private Text clientText;
@@ -32,6 +41,15 @@ namespace MakeItPop
             session = GameSession.Get(config);
             CommissionData commission = session.CurrentCommission;
 
+            bool illustrated = commission.interviewScreen != null;
+            buttonView.SetActive(!illustrated);
+            illustratedView.gameObject.SetActive(illustrated);
+            if (illustrated) illustratedView.Begin(session);
+            else ShowButtonView(commission);
+        }
+
+        private void ShowButtonView(CommissionData commission)
+        {
             clientText.text = $"{commission.clientJob} {config.GetText(commission.clientNameKey)}\n“{config.GetText(commission.requestKey)}”";
             clientPortrait.color = commission.clientColor;
             dialogueText.text = "궁금한 것을 눌러 조사해 보세요.";

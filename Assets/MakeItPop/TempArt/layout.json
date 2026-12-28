@@ -1684,6 +1684,1144 @@
    ],
    "scene": "부품(코드로 배치)",
    "placeholder": true
+  },
+  {
+   "file": "desk/interview_background.png",
+   "px": [
+    3840,
+    1860
+   ],
+   "size_1080p": [
+    2560.0,
+    1240.0
+   ],
+   "center_from_top_left": [
+    960.0,
+    540.0
+   ],
+   "anchored_from_center": [
+    0.0,
+    0.0
+   ],
+   "scene": "인터뷰 shop",
+   "note": "1.5배 해상도. 2560x1240이라 21:9와 16:10을 덮는다. desk/에 두어야 임포트 상한 4096이 적용된다",
+   "placeholder": true
+  },
+  {
+   "file": "interview/scene/painting.png",
+   "px": [
+    1108,
+    780
+   ],
+   "size_1080p": [
+    554.0,
+    390.0
+   ],
+   "center_from_top_left": [
+    926.0,
+    281.0
+   ],
+   "anchored_from_center": [
+    -34.0,
+    259.0
+   ],
+   "scene": "인터뷰 shop",
+   "placeholder": true
+  },
+  {
+   "file": "interview/scene/shelf_props.png",
+   "px": [
+    1016,
+    760
+   ],
+   "size_1080p": [
+    508.0,
+    380.0
+   ],
+   "center_from_top_left": [
+    369.0,
+    345.0
+   ],
+   "anchored_from_center": [
+    -591.0,
+    195.0
+   ],
+   "scene": "인터뷰 shop",
+   "placeholder": true
+  },
+  {
+   "file": "interview/scene/window.png",
+   "px": [
+    504,
+    632
+   ],
+   "size_1080p": [
+    252.0,
+    316.0
+   ],
+   "center_from_top_left": [
+    1694.0,
+    271.0
+   ],
+   "anchored_from_center": [
+    734.0,
+    269.0
+   ],
+   "scene": "인터뷰 shop",
+   "placeholder": true
+  },
+  {
+   "file": "interview/scene/notice_board.png",
+   "px": [
+    548,
+    548
+   ],
+   "size_1080p": [
+    274.0,
+    274.0
+   ],
+   "center_from_top_left": [
+    1696.0,
+    576.0
+   ],
+   "anchored_from_center": [
+    736.0,
+    -36.0
+   ],
+   "scene": "인터뷰 shop",
+   "placeholder": true
+  },
+  {
+   "file": "interview/scene/counter.png",
+   "px": [
+    1156,
+    572
+   ],
+   "size_1080p": [
+    578.0,
+    286.0
+   ],
+   "center_from_top_left": [
+    919.0,
+    864.0
+   ],
+   "anchored_from_center": [
+    -41.0,
+    -324.0
+   ],
+   "scene": "인터뷰 shop",
+   "placeholder": true
+  },
+  {
+   "file": "interview/scene/flour_sacks.png",
+   "px": [
+    880,
+    608
+   ],
+   "size_1080p": [
+    440.0,
+    304.0
+   ],
+   "center_from_top_left": [
+    308.0,
+    804.0
+   ],
+   "anchored_from_center": [
+    -652.0,
+    -264.0
+   ],
+   "scene": "인터뷰 shop",
+   "placeholder": true
+  },
+  {
+   "file": "interview/scene/baguette_barrel.png",
+   "px": [
+    472,
+    664
+   ],
+   "size_1080p": [
+    236.0,
+    332.0
+   ],
+   "center_from_top_left": [
+    1696.0,
+    816.0
+   ],
+   "anchored_from_center": [
+    736.0,
+    -276.0
+   ],
+   "scene": "인터뷰 shop",
+   "placeholder": true
+  },
+  {
+   "file": "interview/scene/oven_body.png",
+   "px": [
+    724,
+    1492
+   ],
+   "size_1080p": [
+    362.0,
+    746.0
+   ],
+   "center_from_top_left": [
+    1358.0,
+    490.0
+   ],
+   "anchored_from_center": [
+    398.0,
+    50.0
+   ],
+   "scene": "인터뷰 shop",
+   "placeholder": true
+  },
+  {
+   "file": "interview/scene/oven_flame.png",
+   "px": [
+    344,
+    356
+   ],
+   "size_1080p": [
+    172.0,
+    178.0
+   ],
+   "center_from_top_left": [
+    1352.0,
+    632.0
+   ],
+   "anchored_from_center": [
+    392.0,
+    -92.0
+   ],
+   "scene": "인터뷰 shop",
+   "pivot_normalized": [
+    0.5,
+    0.0
+   ],
+   "placeholder": true
+  },
+  {
+   "file": "interview/scene/oven_teeth.png",
+   "px": [
+    372,
+    212
+   ],
+   "size_1080p": [
+    186.0,
+    106.0
+   ],
+   "center_from_top_left": [
+    1354.0,
+    466.0
+   ],
+   "anchored_from_center": [
+    394.0,
+    74.0
+   ],
+   "scene": "인터뷰 shop",
+   "placeholder": true
+  },
+  {
+   "file": "interview/scene/oven_ledge.png",
+   "px": [
+    608,
+    108
+   ],
+   "size_1080p": [
+    304.0,
+    54.0
+   ],
+   "center_from_top_left": [
+    1356.0,
+    734.0
+   ],
+   "anchored_from_center": [
+    396.0,
+    -194.0
+   ],
+   "scene": "인터뷰 shop",
+   "placeholder": true
+  },
+  {
+   "file": "interview/scene/baby_dragon.png",
+   "px": [
+    404,
+    228
+   ],
+   "size_1080p": [
+    202.0,
+    114.0
+   ],
+   "center_from_top_left": [
+    1354.0,
+    670.0
+   ],
+   "anchored_from_center": [
+    394.0,
+    -130.0
+   ],
+   "scene": "인터뷰 shop",
+   "pivot_normalized": [
+    0.5,
+    0.0
+   ],
+   "placeholder": true
+  },
+  {
+   "file": "interview/people/ovenja_bust_body.png",
+   "px": [
+    1088,
+    1792
+   ],
+   "size_1080p": [
+    544.0,
+    896.0
+   ],
+   "center_from_top_left": [
+    1512.0,
+    639.0
+   ],
+   "anchored_from_center": [
+    552.0,
+    -99.0
+   ],
+   "scene": "인터뷰 dialogue_right",
+   "note": "작업대용 client/ovenja_* 와 다른 그림",
+   "placeholder": true
+  },
+  {
+   "file": "interview/people/ovenja_bust_arm.png",
+   "px": [
+    448,
+    568
+   ],
+   "size_1080p": [
+    224.0,
+    284.0
+   ],
+   "center_from_top_left": [
+    1805.0,
+    680.0
+   ],
+   "anchored_from_center": [
+    845.0,
+    -140.0
+   ],
+   "scene": "인터뷰 dialogue_right",
+   "note": "작업대용 client/ovenja_* 와 다른 그림",
+   "placeholder": true
+  },
+  {
+   "file": "interview/people/ovenja_bust_face_neutral.png",
+   "px": [
+    388,
+    312
+   ],
+   "size_1080p": [
+    194.0,
+    156.0
+   ],
+   "center_from_top_left": [
+    1560.0,
+    576.0
+   ],
+   "anchored_from_center": [
+    600.0,
+    -36.0
+   ],
+   "scene": "인터뷰 dialogue_right",
+   "note": "작업대용 client/ovenja_* 와 다른 그림",
+   "placeholder": true
+  },
+  {
+   "file": "interview/people/ovenja_bust_face_worried.png",
+   "px": [
+    388,
+    324
+   ],
+   "size_1080p": [
+    194.0,
+    162.0
+   ],
+   "center_from_top_left": [
+    1561.0,
+    571.0
+   ],
+   "anchored_from_center": [
+    601.0,
+    -31.0
+   ],
+   "scene": "인터뷰 dialogue_right",
+   "note": "작업대용 client/ovenja_* 와 다른 그림",
+   "placeholder": true
+  },
+  {
+   "file": "interview/people/ovenja_bust_face_happy.png",
+   "px": [
+    388,
+    348
+   ],
+   "size_1080p": [
+    194.0,
+    174.0
+   ],
+   "center_from_top_left": [
+    1560.0,
+    582.0
+   ],
+   "anchored_from_center": [
+    600.0,
+    -42.0
+   ],
+   "scene": "인터뷰 dialogue_right",
+   "note": "작업대용 client/ovenja_* 와 다른 그림",
+   "placeholder": true
+  },
+  {
+   "file": "interview/people/ovenja_bust_face_delighted.png",
+   "px": [
+    388,
+    396
+   ],
+   "size_1080p": [
+    194.0,
+    198.0
+   ],
+   "center_from_top_left": [
+    1561.0,
+    583.0
+   ],
+   "anchored_from_center": [
+    601.0,
+    -43.0
+   ],
+   "scene": "인터뷰 dialogue_right",
+   "note": "작업대용 client/ovenja_* 와 다른 그림",
+   "placeholder": true
+  },
+  {
+   "file": "interview/people/ovenja_bust_face_upset.png",
+   "px": [
+    388,
+    304
+   ],
+   "size_1080p": [
+    194.0,
+    152.0
+   ],
+   "center_from_top_left": [
+    1560.0,
+    574.0
+   ],
+   "anchored_from_center": [
+    600.0,
+    -34.0
+   ],
+   "scene": "인터뷰 dialogue_right",
+   "note": "작업대용 client/ovenja_* 와 다른 그림",
+   "placeholder": true
+  },
+  {
+   "file": "interview/people/designer_body.png",
+   "px": [
+    972,
+    1548
+   ],
+   "size_1080p": [
+    486.0,
+    774.0
+   ],
+   "center_from_top_left": [
+    384.0,
+    698.0
+   ],
+   "anchored_from_center": [
+    -576.0,
+    -158.0
+   ],
+   "scene": "인터뷰 dialogue_left",
+   "note": "임시 인물",
+   "placeholder": true
+  },
+  {
+   "file": "interview/people/designer_arm.png",
+   "px": [
+    600,
+    612
+   ],
+   "size_1080p": [
+    300.0,
+    306.0
+   ],
+   "center_from_top_left": [
+    311.0,
+    919.0
+   ],
+   "anchored_from_center": [
+    -649.0,
+    -379.0
+   ],
+   "scene": "인터뷰 dialogue_left",
+   "note": "임시 인물",
+   "placeholder": true
+  },
+  {
+   "file": "interview/people/designer_face_neutral.png",
+   "px": [
+    388,
+    312
+   ],
+   "size_1080p": [
+    194.0,
+    156.0
+   ],
+   "center_from_top_left": [
+    360.0,
+    578.0
+   ],
+   "anchored_from_center": [
+    -600.0,
+    -38.0
+   ],
+   "scene": "인터뷰 dialogue_left",
+   "note": "임시 인물",
+   "placeholder": true
+  },
+  {
+   "file": "interview/people/designer_face_think.png",
+   "px": [
+    388,
+    304
+   ],
+   "size_1080p": [
+    194.0,
+    152.0
+   ],
+   "center_from_top_left": [
+    360.0,
+    573.0
+   ],
+   "anchored_from_center": [
+    -600.0,
+    -33.0
+   ],
+   "scene": "인터뷰 dialogue_left",
+   "note": "임시 인물",
+   "placeholder": true
+  },
+  {
+   "file": "interview/people/herald_body.png",
+   "px": [
+    1156,
+    1592
+   ],
+   "size_1080p": [
+    578.0,
+    796.0
+   ],
+   "center_from_top_left": [
+    1550.0,
+    685.0
+   ],
+   "anchored_from_center": [
+    590.0,
+    -145.0
+   ],
+   "scene": "인터뷰 dialogue_right",
+   "note": "임시 인물",
+   "placeholder": true
+  },
+  {
+   "file": "interview/people/herald_face.png",
+   "px": [
+    388,
+    340
+   ],
+   "size_1080p": [
+    194.0,
+    170.0
+   ],
+   "center_from_top_left": [
+    1560.0,
+    583.0
+   ],
+   "anchored_from_center": [
+    600.0,
+    -43.0
+   ],
+   "scene": "인터뷰 dialogue_right",
+   "note": "임시 인물",
+   "placeholder": true
+  },
+  {
+   "file": "interview/people/villager_body.png",
+   "px": [
+    1140,
+    1400
+   ],
+   "size_1080p": [
+    570.0,
+    700.0
+   ],
+   "center_from_top_left": [
+    1554.0,
+    734.0
+   ],
+   "anchored_from_center": [
+    594.0,
+    -194.0
+   ],
+   "scene": "인터뷰 dialogue_right",
+   "note": "임시 인물",
+   "placeholder": true
+  },
+  {
+   "file": "interview/people/villager_face.png",
+   "px": [
+    388,
+    344
+   ],
+   "size_1080p": [
+    194.0,
+    172.0
+   ],
+   "center_from_top_left": [
+    1561.0,
+    582.0
+   ],
+   "anchored_from_center": [
+    601.0,
+    -42.0
+   ],
+   "scene": "인터뷰 dialogue_right",
+   "note": "임시 인물",
+   "placeholder": true
+  },
+  {
+   "file": "interview/ui/dialog.png",
+   "px": [
+    1924,
+    592
+   ],
+   "size_1080p": [
+    962.0,
+    296.0
+   ],
+   "center_from_top_left": [
+    961.0,
+    919.5
+   ],
+   "anchored_from_center": [
+    1.0,
+    -379.5
+   ],
+   "scene": "인터뷰 dialogue_ui",
+   "nine_slice_border_px": [
+    190,
+    100,
+    190,
+    100
+   ],
+   "note": "대화창",
+   "placeholder": true
+  },
+  {
+   "file": "interview/ui/name_red.png",
+   "px": [
+    480,
+    172
+   ],
+   "size_1080p": [
+    240.0,
+    86.0
+   ],
+   "center_from_top_left": [
+    1360.0,
+    778.0
+   ],
+   "anchored_from_center": [
+    400.0,
+    -238.0
+   ],
+   "scene": "인터뷰 dialogue_ui",
+   "nine_slice_border_px": [
+    28,
+    28,
+    28,
+    28
+   ],
+   "note": "상대 이름표",
+   "placeholder": true
+  },
+  {
+   "file": "interview/ui/name_purple.png",
+   "px": [
+    480,
+    172
+   ],
+   "size_1080p": [
+    240.0,
+    86.0
+   ],
+   "center_from_top_left": [
+    560.0,
+    778.0
+   ],
+   "anchored_from_center": [
+    -400.0,
+    -238.0
+   ],
+   "scene": "인터뷰 dialogue_ui",
+   "nine_slice_border_px": [
+    28,
+    28,
+    28,
+    28
+   ],
+   "note": "주인공 이름표",
+   "placeholder": true
+  },
+  {
+   "file": "interview/ui/choice.png",
+   "px": [
+    968,
+    172
+   ],
+   "size_1080p": [
+    484.0,
+    86.0
+   ],
+   "center_from_top_left": [
+    960.0,
+    519.0
+   ],
+   "anchored_from_center": [
+    0.0,
+    21.0
+   ],
+   "scene": "인터뷰 dialogue_ui",
+   "nine_slice_border_px": [
+    28,
+    0,
+    120,
+    0
+   ],
+   "note": "선택지. 가로로만 늘린다",
+   "placeholder": true
+  },
+  {
+   "file": "interview/ui/choice_selected.png",
+   "px": [
+    968,
+    172
+   ],
+   "size_1080p": [
+    484.0,
+    86.0
+   ],
+   "scene": "인터뷰 부품(코드로 배치)",
+   "nine_slice_border_px": [
+    28,
+    0,
+    120,
+    0
+   ],
+   "note": "선택지, 가리킬 때. 가로로만 늘린다",
+   "placeholder": true
+  },
+  {
+   "file": "interview/ui/item_card.png",
+   "px": [
+    748,
+    620
+   ],
+   "size_1080p": [
+    374.0,
+    310.0
+   ],
+   "center_from_top_left": [
+    960.0,
+    400.0
+   ],
+   "anchored_from_center": [
+    0.0,
+    140.0
+   ],
+   "scene": "인터뷰 dialogue_ui",
+   "nine_slice_border_px": [
+    56,
+    56,
+    56,
+    56
+   ],
+   "note": "물건 뒤의 카드",
+   "placeholder": true
+  },
+  {
+   "file": "interview/ui/clue_plate.png",
+   "px": [
+    664,
+    228
+   ],
+   "size_1080p": [
+    332.0,
+    114.0
+   ],
+   "center_from_top_left": [
+    960.0,
+    702.0
+   ],
+   "anchored_from_center": [
+    0.0,
+    -162.0
+   ],
+   "scene": "인터뷰 clue_found",
+   "nine_slice_border_px": [
+    32,
+    32,
+    32,
+    32
+   ],
+   "note": "찾은 단서 문장",
+   "placeholder": true
+  },
+  {
+   "file": "interview/ui/toast.png",
+   "px": [
+    640,
+    180
+   ],
+   "size_1080p": [
+    320.0,
+    90.0
+   ],
+   "scene": "인터뷰 부품(코드로 배치)",
+   "nine_slice_border_px": [
+    28,
+    28,
+    28,
+    28
+   ],
+   "note": "안내 문장",
+   "placeholder": true
+  },
+  {
+   "file": "interview/ui/title.png",
+   "px": [
+    1036,
+    204
+   ],
+   "size_1080p": [
+    518.0,
+    102.0
+   ],
+   "center_from_top_left": [
+    346.0,
+    72.0
+   ],
+   "anchored_from_center": [
+    -614.0,
+    468.0
+   ],
+   "scene": "인터뷰 shop",
+   "nine_slice_border_px": [
+    36,
+    0,
+    130,
+    0
+   ],
+   "note": "의뢰 이름표. 가로로만 늘린다",
+   "placeholder": true
+  },
+  {
+   "file": "interview/ui/clue_count.png",
+   "px": [
+    644,
+    248
+   ],
+   "size_1080p": [
+    322.0,
+    124.0
+   ],
+   "center_from_top_left": [
+    1721.0,
+    82.0
+   ],
+   "anchored_from_center": [
+    761.0,
+    458.0
+   ],
+   "scene": "인터뷰 shop",
+   "nine_slice_border_px": [
+    200,
+    0,
+    36,
+    0
+   ],
+   "note": "단서 개수. 가로로만 늘린다",
+   "placeholder": true
+  },
+  {
+   "file": "interview/ui/notebook.png",
+   "px": [
+    1240,
+    1892
+   ],
+   "size_1080p": [
+    620.0,
+    946.0
+   ],
+   "center_from_top_left": [
+    1591.0,
+    562.0
+   ],
+   "anchored_from_center": [
+    631.0,
+    -22.0
+   ],
+   "scene": "인터뷰 notebook",
+   "note": "수첩",
+   "placeholder": true
+  },
+  {
+   "file": "interview/ui/clue_slot_empty.png",
+   "px": [
+    944,
+    184
+   ],
+   "size_1080p": [
+    472.0,
+    92.0
+   ],
+   "scene": "인터뷰 부품(코드로 배치)",
+   "note": "빈 단서 칸",
+   "placeholder": true
+  },
+  {
+   "file": "interview/ui/clue_slip_yellow.png",
+   "px": [
+    956,
+    232
+   ],
+   "size_1080p": [
+    478.0,
+    116.0
+   ],
+   "center_from_top_left": [
+    1570.0,
+    292.0
+   ],
+   "anchored_from_center": [
+    610.0,
+    248.0
+   ],
+   "scene": "인터뷰 notebook",
+   "nine_slice_border_px": [
+    60,
+    28,
+    32,
+    28
+   ],
+   "note": "단서 쪽지",
+   "placeholder": true
+  },
+  {
+   "file": "interview/ui/clue_slip_orange.png",
+   "px": [
+    956,
+    232
+   ],
+   "size_1080p": [
+    478.0,
+    116.0
+   ],
+   "center_from_top_left": [
+    1570.0,
+    408.0
+   ],
+   "anchored_from_center": [
+    610.0,
+    132.0
+   ],
+   "scene": "인터뷰 notebook",
+   "nine_slice_border_px": [
+    60,
+    28,
+    32,
+    28
+   ],
+   "note": "단서 쪽지",
+   "placeholder": true
+  },
+  {
+   "file": "interview/ui/clue_slip_green.png",
+   "px": [
+    956,
+    232
+   ],
+   "size_1080p": [
+    478.0,
+    116.0
+   ],
+   "center_from_top_left": [
+    1570.0,
+    524.0
+   ],
+   "anchored_from_center": [
+    610.0,
+    16.0
+   ],
+   "scene": "인터뷰 notebook",
+   "nine_slice_border_px": [
+    60,
+    28,
+    32,
+    28
+   ],
+   "note": "단서 쪽지",
+   "placeholder": true
+  },
+  {
+   "file": "interview/ui/clue_slip_red.png",
+   "px": [
+    956,
+    232
+   ],
+   "size_1080p": [
+    478.0,
+    116.0
+   ],
+   "center_from_top_left": [
+    1570.0,
+    640.0
+   ],
+   "anchored_from_center": [
+    610.0,
+    -100.0
+   ],
+   "scene": "인터뷰 notebook",
+   "nine_slice_border_px": [
+    60,
+    28,
+    32,
+    28
+   ],
+   "note": "단서 쪽지",
+   "placeholder": true
+  },
+  {
+   "file": "interview/ui/clue_slip_purple.png",
+   "px": [
+    956,
+    232
+   ],
+   "size_1080p": [
+    478.0,
+    116.0
+   ],
+   "center_from_top_left": [
+    1570.0,
+    756.0
+   ],
+   "anchored_from_center": [
+    610.0,
+    -216.0
+   ],
+   "scene": "인터뷰 notebook",
+   "nine_slice_border_px": [
+    60,
+    28,
+    32,
+    28
+   ],
+   "note": "단서 쪽지",
+   "placeholder": true
+  },
+  {
+   "file": "interview/cursor/lens.png",
+   "px": [
+    276,
+    268
+   ],
+   "size_1080p": [
+    138.0,
+    134.0
+   ],
+   "scene": "인터뷰 부품(코드로 배치)",
+   "pivot_normalized": [
+    0.3333,
+    0.6642
+   ],
+   "note": "돋보기. 알의 가운데가 클릭 위치",
+   "placeholder": true
+  },
+  {
+   "file": "interview/cursor/lens_hit.png",
+   "px": [
+    276,
+    268
+   ],
+   "size_1080p": [
+    138.0,
+    134.0
+   ],
+   "scene": "인터뷰 부품(코드로 배치)",
+   "pivot_normalized": [
+    0.3333,
+    0.6642
+   ],
+   "note": "조사할 곳 위의 돋보기",
+   "placeholder": true
+  },
+  {
+   "file": "interview/fx/clue_medal.png",
+   "px": [
+    460,
+    548
+   ],
+   "size_1080p": [
+    230.0,
+    274.0
+   ],
+   "center_from_top_left": [
+    960.0,
+    401.0
+   ],
+   "anchored_from_center": [
+    0.0,
+    139.0
+   ],
+   "scene": "인터뷰 clue_found",
+   "note": "단서 발견",
+   "placeholder": true
+  },
+  {
+   "file": "interview/fx/confetti.png",
+   "px": [
+    64,
+    52
+   ],
+   "size_1080p": [
+    32.0,
+    26.0
+   ],
+   "scene": "인터뷰 부품(코드로 배치)",
+   "note": "흰색. color로 색을 넣는다",
+   "placeholder": true
+  },
+  {
+   "file": "interview/scene/news_bluemoon.png",
+   "px": [
+    700,
+    868
+   ],
+   "size_1080p": [
+    350.0,
+    434.0
+   ],
+   "scene": "인터뷰 부품(코드로 배치)",
+   "note": "게시판을 조사할 때 크게 보이는 소식",
+   "placeholder": true
   }
  ],
  "labels": [
@@ -1847,5 +2985,1219 @@
    200,
    120
   ]
+ },
+ "interview": {
+  "coordinate_note": "rect는 화면 왼쪽 위 기준 [x, y, 너비, 높이]. anchored_from_center는 화면 가운데 기준, 위쪽이 +. 둘 다 그림의 가운데 위치이며 pivot과 무관",
+  "placements": [
+   {
+    "state": "shop",
+    "id": "background",
+    "file": "desk/interview_background.png",
+    "rect": [
+     -320,
+     -80,
+     2560,
+     1240
+    ],
+    "anchored_from_center": [
+     0.0,
+     0.0
+    ],
+    "size_1080p": [
+     2560,
+     1240
+    ],
+    "draw_order": 0
+   },
+   {
+    "state": "shop",
+    "id": "painting",
+    "file": "interview/scene/painting.png",
+    "rect": [
+     649.0,
+     86.0,
+     554.0,
+     390.0
+    ],
+    "anchored_from_center": [
+     -34.0,
+     259.0
+    ],
+    "size_1080p": [
+     554.0,
+     390.0
+    ],
+    "draw_order": 1
+   },
+   {
+    "state": "shop",
+    "id": "shelf_props",
+    "file": "interview/scene/shelf_props.png",
+    "rect": [
+     115.0,
+     155.0,
+     508.0,
+     380.0
+    ],
+    "anchored_from_center": [
+     -591.0,
+     195.0
+    ],
+    "size_1080p": [
+     508.0,
+     380.0
+    ],
+    "draw_order": 2
+   },
+   {
+    "state": "shop",
+    "id": "window",
+    "file": "interview/scene/window.png",
+    "rect": [
+     1568.0,
+     113.0,
+     252.0,
+     316.0
+    ],
+    "anchored_from_center": [
+     734.0,
+     269.0
+    ],
+    "size_1080p": [
+     252.0,
+     316.0
+    ],
+    "draw_order": 3
+   },
+   {
+    "state": "shop",
+    "id": "notice_board",
+    "file": "interview/scene/notice_board.png",
+    "rect": [
+     1559.0,
+     439.0,
+     274.0,
+     274.0
+    ],
+    "anchored_from_center": [
+     736.0,
+     -36.0
+    ],
+    "size_1080p": [
+     274.0,
+     274.0
+    ],
+    "draw_order": 4
+   },
+   {
+    "state": "shop",
+    "id": "oven_body",
+    "file": "interview/scene/oven_body.png",
+    "rect": [
+     1177.0,
+     117.0,
+     362.0,
+     746.0
+    ],
+    "anchored_from_center": [
+     398.0,
+     50.0
+    ],
+    "size_1080p": [
+     362.0,
+     746.0
+    ],
+    "draw_order": 5
+   },
+   {
+    "state": "shop",
+    "id": "oven_flame",
+    "file": "interview/scene/oven_flame.png",
+    "rect": [
+     1266.0,
+     543.0,
+     172.0,
+     178.0
+    ],
+    "anchored_from_center": [
+     392.0,
+     -92.0
+    ],
+    "size_1080p": [
+     172.0,
+     178.0
+    ],
+    "draw_order": 6
+   },
+   {
+    "state": "shop",
+    "id": "baby_dragon",
+    "file": "interview/scene/baby_dragon.png",
+    "rect": [
+     1253.0,
+     613.0,
+     202.0,
+     114.0
+    ],
+    "anchored_from_center": [
+     394.0,
+     -130.0
+    ],
+    "size_1080p": [
+     202.0,
+     114.0
+    ],
+    "draw_order": 7
+   },
+   {
+    "state": "shop",
+    "id": "oven_teeth",
+    "file": "interview/scene/oven_teeth.png",
+    "rect": [
+     1261.0,
+     413.0,
+     186.0,
+     106.0
+    ],
+    "anchored_from_center": [
+     394.0,
+     74.0
+    ],
+    "size_1080p": [
+     186.0,
+     106.0
+    ],
+    "draw_order": 8
+   },
+   {
+    "state": "shop",
+    "id": "oven_ledge",
+    "file": "interview/scene/oven_ledge.png",
+    "rect": [
+     1204.0,
+     707.0,
+     304.0,
+     54.0
+    ],
+    "anchored_from_center": [
+     396.0,
+     -194.0
+    ],
+    "size_1080p": [
+     304.0,
+     54.0
+    ],
+    "draw_order": 9
+   },
+   {
+    "state": "shop",
+    "id": "ovenja_body",
+    "file": "interview/people/ovenja_bust_body.png",
+    "rect": [
+     709.74,
+     313.46,
+     348.72,
+     574.36
+    ],
+    "anchored_from_center": [
+     -75.9,
+     -60.64
+    ],
+    "size_1080p": [
+     348.72,
+     574.36
+    ],
+    "draw_order": 10
+   },
+   {
+    "state": "shop",
+    "id": "ovenja_arm",
+    "file": "interview/people/ovenja_bust_arm.png",
+    "rect": [
+     1000.13,
+     535.9,
+     143.59,
+     182.05
+    ],
+    "anchored_from_center": [
+     111.92,
+     -86.92
+    ],
+    "size_1080p": [
+     143.59,
+     182.05
+    ],
+    "draw_order": 11
+   },
+   {
+    "state": "shop",
+    "id": "ovenja_face_neutral",
+    "file": "interview/people/ovenja_bust_face_neutral.png",
+    "rect": [
+     852.69,
+     510.26,
+     124.36,
+     100.0
+    ],
+    "anchored_from_center": [
+     -45.13,
+     -20.26
+    ],
+    "size_1080p": [
+     124.36,
+     100.0
+    ],
+    "draw_order": 12
+   },
+   {
+    "state": "shop",
+    "id": "counter",
+    "file": "interview/scene/counter.png",
+    "rect": [
+     630.0,
+     721.0,
+     578.0,
+     286.0
+    ],
+    "anchored_from_center": [
+     -41.0,
+     -324.0
+    ],
+    "size_1080p": [
+     578.0,
+     286.0
+    ],
+    "draw_order": 13
+   },
+   {
+    "state": "shop",
+    "id": "flour_sacks",
+    "file": "interview/scene/flour_sacks.png",
+    "rect": [
+     88.0,
+     652.0,
+     440.0,
+     304.0
+    ],
+    "anchored_from_center": [
+     -652.0,
+     -264.0
+    ],
+    "size_1080p": [
+     440.0,
+     304.0
+    ],
+    "draw_order": 14
+   },
+   {
+    "state": "shop",
+    "id": "baguette_barrel",
+    "file": "interview/scene/baguette_barrel.png",
+    "rect": [
+     1578.0,
+     650.0,
+     236.0,
+     332.0
+    ],
+    "anchored_from_center": [
+     736.0,
+     -276.0
+    ],
+    "size_1080p": [
+     236.0,
+     332.0
+    ],
+    "draw_order": 15
+   },
+   {
+    "state": "shop",
+    "id": "title",
+    "file": "interview/ui/title.png",
+    "rect": [
+     87.0,
+     21.0,
+     518.0,
+     102.0
+    ],
+    "anchored_from_center": [
+     -614.0,
+     468.0
+    ],
+    "size_1080p": [
+     518.0,
+     102.0
+    ],
+    "draw_order": 16
+   },
+   {
+    "state": "shop",
+    "id": "hint_button",
+    "file": "ui/label_cream.png",
+    "rect": [
+     1206,
+     33,
+     224,
+     66
+    ],
+    "anchored_from_center": [
+     358.0,
+     474.0
+    ],
+    "size_1080p": [
+     224,
+     66
+    ],
+    "draw_order": 17
+   },
+   {
+    "state": "shop",
+    "id": "sound_button",
+    "file": "ui/label_yellow.png",
+    "rect": [
+     1440,
+     33,
+     110,
+     66
+    ],
+    "anchored_from_center": [
+     535.0,
+     474.0
+    ],
+    "size_1080p": [
+     110,
+     66
+    ],
+    "draw_order": 18
+   },
+   {
+    "state": "shop",
+    "id": "clue_count",
+    "file": "interview/ui/clue_count.png",
+    "rect": [
+     1560.0,
+     20.0,
+     322.0,
+     124.0
+    ],
+    "anchored_from_center": [
+     761.0,
+     458.0
+    ],
+    "size_1080p": [
+     322.0,
+     124.0
+    ],
+    "draw_order": 19
+   },
+   {
+    "state": "dialogue_left",
+    "id": "designer_body",
+    "file": "interview/people/designer_body.png",
+    "rect": [
+     141.0,
+     311.0,
+     486.0,
+     774.0
+    ],
+    "anchored_from_center": [
+     -576.0,
+     -158.0
+    ],
+    "size_1080p": [
+     486.0,
+     774.0
+    ],
+    "draw_order": 0
+   },
+   {
+    "state": "dialogue_left",
+    "id": "designer_arm",
+    "file": "interview/people/designer_arm.png",
+    "rect": [
+     161.0,
+     766.0,
+     300.0,
+     306.0
+    ],
+    "anchored_from_center": [
+     -649.0,
+     -379.0
+    ],
+    "size_1080p": [
+     300.0,
+     306.0
+    ],
+    "draw_order": 1
+   },
+   {
+    "state": "dialogue_left",
+    "id": "designer_face_neutral",
+    "file": "interview/people/designer_face_neutral.png",
+    "rect": [
+     263.0,
+     500.0,
+     194.0,
+     156.0
+    ],
+    "anchored_from_center": [
+     -600.0,
+     -38.0
+    ],
+    "size_1080p": [
+     194.0,
+     156.0
+    ],
+    "draw_order": 2
+   },
+   {
+    "state": "dialogue_left",
+    "id": "designer_face_think",
+    "file": "interview/people/designer_face_think.png",
+    "rect": [
+     263.0,
+     497.0,
+     194.0,
+     152.0
+    ],
+    "anchored_from_center": [
+     -600.0,
+     -33.0
+    ],
+    "size_1080p": [
+     194.0,
+     152.0
+    ],
+    "draw_order": 3
+   },
+   {
+    "state": "dialogue_right",
+    "id": "ovenja_body",
+    "file": "interview/people/ovenja_bust_body.png",
+    "rect": [
+     1240.0,
+     191.0,
+     544.0,
+     896.0
+    ],
+    "anchored_from_center": [
+     552.0,
+     -99.0
+    ],
+    "size_1080p": [
+     544.0,
+     896.0
+    ],
+    "draw_order": 0
+   },
+   {
+    "state": "dialogue_right",
+    "id": "ovenja_arm",
+    "file": "interview/people/ovenja_bust_arm.png",
+    "rect": [
+     1693.0,
+     538.0,
+     224.0,
+     284.0
+    ],
+    "anchored_from_center": [
+     845.0,
+     -140.0
+    ],
+    "size_1080p": [
+     224.0,
+     284.0
+    ],
+    "draw_order": 1
+   },
+   {
+    "state": "dialogue_right",
+    "id": "ovenja_face_neutral",
+    "file": "interview/people/ovenja_bust_face_neutral.png",
+    "rect": [
+     1463.0,
+     498.0,
+     194.0,
+     156.0
+    ],
+    "anchored_from_center": [
+     600.0,
+     -36.0
+    ],
+    "size_1080p": [
+     194.0,
+     156.0
+    ],
+    "draw_order": 2
+   },
+   {
+    "state": "dialogue_right",
+    "id": "ovenja_face_worried",
+    "file": "interview/people/ovenja_bust_face_worried.png",
+    "rect": [
+     1464.0,
+     490.0,
+     194.0,
+     162.0
+    ],
+    "anchored_from_center": [
+     601.0,
+     -31.0
+    ],
+    "size_1080p": [
+     194.0,
+     162.0
+    ],
+    "draw_order": 3
+   },
+   {
+    "state": "dialogue_right",
+    "id": "ovenja_face_happy",
+    "file": "interview/people/ovenja_bust_face_happy.png",
+    "rect": [
+     1463.0,
+     495.0,
+     194.0,
+     174.0
+    ],
+    "anchored_from_center": [
+     600.0,
+     -42.0
+    ],
+    "size_1080p": [
+     194.0,
+     174.0
+    ],
+    "draw_order": 4
+   },
+   {
+    "state": "dialogue_right",
+    "id": "ovenja_face_delighted",
+    "file": "interview/people/ovenja_bust_face_delighted.png",
+    "rect": [
+     1464.0,
+     484.0,
+     194.0,
+     198.0
+    ],
+    "anchored_from_center": [
+     601.0,
+     -43.0
+    ],
+    "size_1080p": [
+     194.0,
+     198.0
+    ],
+    "draw_order": 5
+   },
+   {
+    "state": "dialogue_right",
+    "id": "ovenja_face_upset",
+    "file": "interview/people/ovenja_bust_face_upset.png",
+    "rect": [
+     1463.0,
+     498.0,
+     194.0,
+     152.0
+    ],
+    "anchored_from_center": [
+     600.0,
+     -34.0
+    ],
+    "size_1080p": [
+     194.0,
+     152.0
+    ],
+    "draw_order": 6
+   },
+   {
+    "state": "dialogue_right",
+    "id": "herald_body",
+    "file": "interview/people/herald_body.png",
+    "rect": [
+     1261.0,
+     287.0,
+     578.0,
+     796.0
+    ],
+    "anchored_from_center": [
+     590.0,
+     -145.0
+    ],
+    "size_1080p": [
+     578.0,
+     796.0
+    ],
+    "draw_order": 7
+   },
+   {
+    "state": "dialogue_right",
+    "id": "herald_face",
+    "file": "interview/people/herald_face.png",
+    "rect": [
+     1463.0,
+     498.0,
+     194.0,
+     170.0
+    ],
+    "anchored_from_center": [
+     600.0,
+     -43.0
+    ],
+    "size_1080p": [
+     194.0,
+     170.0
+    ],
+    "draw_order": 8
+   },
+   {
+    "state": "dialogue_right",
+    "id": "villager_body",
+    "file": "interview/people/villager_body.png",
+    "rect": [
+     1269.0,
+     384.0,
+     570.0,
+     700.0
+    ],
+    "anchored_from_center": [
+     594.0,
+     -194.0
+    ],
+    "size_1080p": [
+     570.0,
+     700.0
+    ],
+    "draw_order": 9
+   },
+   {
+    "state": "dialogue_right",
+    "id": "villager_face",
+    "file": "interview/people/villager_face.png",
+    "rect": [
+     1464.0,
+     496.0,
+     194.0,
+     172.0
+    ],
+    "anchored_from_center": [
+     601.0,
+     -42.0
+    ],
+    "size_1080p": [
+     194.0,
+     172.0
+    ],
+    "draw_order": 10
+   },
+   {
+    "state": "dialogue_ui",
+    "id": "dialog",
+    "file": "interview/ui/dialog.png",
+    "rect": [
+     389,
+     771,
+     1144,
+     297
+    ],
+    "anchored_from_center": [
+     1.0,
+     -379.5
+    ],
+    "size_1080p": [
+     1144,
+     297
+    ],
+    "draw_order": 0
+   },
+   {
+    "state": "dialogue_ui",
+    "id": "name_left",
+    "file": "interview/ui/name_purple.png",
+    "rect": [
+     440,
+     735,
+     240,
+     86
+    ],
+    "anchored_from_center": [
+     -400.0,
+     -238.0
+    ],
+    "size_1080p": [
+     240,
+     86
+    ],
+    "draw_order": 1
+   },
+   {
+    "state": "dialogue_ui",
+    "id": "name_right",
+    "file": "interview/ui/name_red.png",
+    "rect": [
+     1240,
+     735,
+     240,
+     86
+    ],
+    "anchored_from_center": [
+     400.0,
+     -238.0
+    ],
+    "size_1080p": [
+     240,
+     86
+    ],
+    "draw_order": 2
+   },
+   {
+    "state": "dialogue_ui",
+    "id": "choice_1",
+    "file": "interview/ui/choice.png",
+    "rect": [
+     638,
+     476,
+     644,
+     86
+    ],
+    "anchored_from_center": [
+     0.0,
+     21.0
+    ],
+    "size_1080p": [
+     644,
+     86
+    ],
+    "draw_order": 3
+   },
+   {
+    "state": "dialogue_ui",
+    "id": "choice_2",
+    "file": "interview/ui/choice.png",
+    "rect": [
+     638,
+     572,
+     644,
+     86
+    ],
+    "anchored_from_center": [
+     0.0,
+     -75.0
+    ],
+    "size_1080p": [
+     644,
+     86
+    ],
+    "draw_order": 4
+   },
+   {
+    "state": "dialogue_ui",
+    "id": "choice_3",
+    "file": "interview/ui/choice.png",
+    "rect": [
+     638,
+     668,
+     644,
+     86
+    ],
+    "anchored_from_center": [
+     0.0,
+     -171.0
+    ],
+    "size_1080p": [
+     644,
+     86
+    ],
+    "draw_order": 5
+   },
+   {
+    "state": "dialogue_ui",
+    "id": "item_card",
+    "file": "interview/ui/item_card.png",
+    "rect": [
+     660,
+     150,
+     600,
+     500
+    ],
+    "anchored_from_center": [
+     0.0,
+     140.0
+    ],
+    "size_1080p": [
+     600,
+     500
+    ],
+    "draw_order": 6
+   },
+   {
+    "state": "clue_found",
+    "id": "medal",
+    "file": "interview/fx/clue_medal.png",
+    "rect": [
+     845.0,
+     264.0,
+     230.0,
+     274.0
+    ],
+    "anchored_from_center": [
+     0.0,
+     139.0
+    ],
+    "size_1080p": [
+     230.0,
+     274.0
+    ],
+    "draw_order": 0
+   },
+   {
+    "state": "clue_found",
+    "id": "plate",
+    "file": "interview/ui/clue_plate.png",
+    "rect": [
+     560,
+     652,
+     800,
+     100
+    ],
+    "anchored_from_center": [
+     0.0,
+     -162.0
+    ],
+    "size_1080p": [
+     800,
+     100
+    ],
+    "draw_order": 1
+   },
+   {
+    "state": "notebook",
+    "id": "panel",
+    "file": "interview/ui/notebook.png",
+    "rect": [
+     1281.0,
+     89.0,
+     620.0,
+     946.0
+    ],
+    "anchored_from_center": [
+     631.0,
+     -22.0
+    ],
+    "size_1080p": [
+     620.0,
+     946.0
+    ],
+    "draw_order": 0
+   },
+   {
+    "state": "notebook",
+    "id": "slip_1",
+    "file": "interview/ui/clue_slip_yellow.png",
+    "rect": [
+     1331.0,
+     234.0,
+     478.0,
+     116.0
+    ],
+    "anchored_from_center": [
+     610.0,
+     248.0
+    ],
+    "size_1080p": [
+     478.0,
+     116.0
+    ],
+    "draw_order": 1
+   },
+   {
+    "state": "notebook",
+    "id": "slip_2",
+    "file": "interview/ui/clue_slip_orange.png",
+    "rect": [
+     1331.0,
+     350.0,
+     478.0,
+     116.0
+    ],
+    "anchored_from_center": [
+     610.0,
+     132.0
+    ],
+    "size_1080p": [
+     478.0,
+     116.0
+    ],
+    "draw_order": 2
+   },
+   {
+    "state": "notebook",
+    "id": "slip_3",
+    "file": "interview/ui/clue_slip_green.png",
+    "rect": [
+     1331.0,
+     466.0,
+     478.0,
+     116.0
+    ],
+    "anchored_from_center": [
+     610.0,
+     16.0
+    ],
+    "size_1080p": [
+     478.0,
+     116.0
+    ],
+    "draw_order": 3
+   },
+   {
+    "state": "notebook",
+    "id": "slip_4",
+    "file": "interview/ui/clue_slip_red.png",
+    "rect": [
+     1331.0,
+     582.0,
+     478.0,
+     116.0
+    ],
+    "anchored_from_center": [
+     610.0,
+     -100.0
+    ],
+    "size_1080p": [
+     478.0,
+     116.0
+    ],
+    "draw_order": 4
+   },
+   {
+    "state": "notebook",
+    "id": "slip_5",
+    "file": "interview/ui/clue_slip_purple.png",
+    "rect": [
+     1331.0,
+     698.0,
+     478.0,
+     116.0
+    ],
+    "anchored_from_center": [
+     610.0,
+     -216.0
+    ],
+    "size_1080p": [
+     478.0,
+     116.0
+    ],
+    "draw_order": 5
+   },
+   {
+    "state": "notebook",
+    "id": "start_button",
+    "file": "ui/label_green.png",
+    "rect": [
+     1336,
+     878,
+     300,
+     80
+    ],
+    "anchored_from_center": [
+     526.0,
+     -378.0
+    ],
+    "size_1080p": [
+     300,
+     80
+    ],
+    "draw_order": 6
+   },
+   {
+    "state": "notebook",
+    "id": "close_button",
+    "file": "ui/label_cream.png",
+    "rect": [
+     1652,
+     878,
+     140,
+     80
+    ],
+    "anchored_from_center": [
+     762.0,
+     -378.0
+    ],
+    "size_1080p": [
+     140,
+     80
+    ],
+    "draw_order": 7
+   }
+  ],
+  "hotspots": [
+   {
+    "id": "painting",
+    "rect": [
+     660,
+     96,
+     516,
+     350
+    ],
+    "interview_entry": 0,
+    "clue_key": "q1.clue_wall"
+   },
+   {
+    "id": "props",
+    "rect": [
+     112,
+     150,
+     506,
+     390
+    ],
+    "interview_entry": 1,
+    "clue_key": "q1.clue_props"
+   },
+   {
+    "id": "oven",
+    "rect": [
+     1192,
+     130,
+     320,
+     702
+    ],
+    "interview_entry": 2,
+    "clue_key": ""
+   },
+   {
+    "id": "owner",
+    "rect": [
+     790,
+     325,
+     300,
+     450
+    ],
+    "interview_entry": -1,
+    "clue_key": "q1.clue_festival"
+   },
+   {
+    "id": "news",
+    "rect": [
+     1576,
+     448,
+     228,
+     204
+    ],
+    "interview_entry": 5,
+    "clue_key": "q1.clue_bluemoon"
+   },
+   {
+    "id": "rumor",
+    "rect": [
+     1576,
+     118,
+     228,
+     302
+    ],
+    "interview_entry": 6,
+    "clue_key": "q1.clue_rumor"
+   },
+   {
+    "id": "sacks",
+    "rect": [
+     100,
+     656,
+     404,
+     270
+    ],
+    "interview_entry": -1,
+    "clue_key": ""
+   },
+   {
+    "id": "bread",
+    "rect": [
+     1594,
+     654,
+     192,
+     300
+    ],
+    "interview_entry": -1,
+    "clue_key": ""
+   }
+  ],
+  "text_areas": {
+   "dialog": {
+    "rect": [
+     481,
+     829,
+     965,
+     186
+    ],
+    "font": "명조",
+    "size": 43
+   },
+   "name_left": {
+    "rect": [
+     440,
+     735,
+     240,
+     78
+    ],
+    "font": "명조",
+    "size": 37
+   },
+   "name_right": {
+    "rect": [
+     1240,
+     735,
+     240,
+     78
+    ],
+    "font": "명조",
+    "size": 37
+   },
+   "choice": {
+    "offset": [
+     36,
+     0
+    ],
+    "font": "명조",
+    "size": 35
+   },
+   "title": {
+    "rect": [
+     124,
+     26,
+     420,
+     74
+    ],
+    "font": "명조",
+    "size": 33
+   },
+   "clue_count": {
+    "rect": [
+     1666,
+     20,
+     200,
+     84
+    ],
+    "font": "명조",
+    "size": 33
+   },
+   "clue_found": {
+    "rect": [
+     460,
+     540,
+     1000,
+     100
+    ],
+    "font": "굵은",
+    "size": 74
+   },
+   "notebook_slip": {
+    "offset": [
+     46,
+     0
+    ],
+    "font": "명조",
+    "size": 30
+   }
+  },
+  "hotspot_note": "interview_entry는 Commission_01_Ovenja의 interviewEntries 순서(0부터). owner는 3번(팝하게)과 4번(가게 자랑)을 선택지로 묶는다. 겹치는 곳은 owner가 painting보다 앞"
  }
 }

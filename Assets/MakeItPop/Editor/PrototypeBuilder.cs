@@ -47,6 +47,7 @@ namespace MakeItPop.EditorTools
 
             BuildScene(SceneFlow.Lobby, BuildLobby);
             BuildScene(SceneFlow.Interview, BuildInterview);
+            AddIllustratedInterview();
             BuildScene(SceneFlow.Workshop, BuildWorkshop);
             BuildScene(SceneFlow.Result, BuildResult);
 

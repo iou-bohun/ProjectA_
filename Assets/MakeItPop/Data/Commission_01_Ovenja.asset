@@ -69,6 +69,7 @@ MonoBehaviour:
   - id: fire
     textKey: q1.phrase_fire
     defaultSize: {x: 14, y: 2}
+  interviewScreen: {fileID: 11400000, guid: d1d596afc856b284c9936cfb1cbbcbec, type: 2}
   interviewEntries:
   - source: 0
     label: "\uBCBD\uC758 \uADF8\uB9BC"

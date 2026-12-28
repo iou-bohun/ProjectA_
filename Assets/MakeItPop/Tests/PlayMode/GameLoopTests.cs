@@ -29,7 +29,7 @@ namespace MakeItPop.Tests
             Assert.IsFalse(FindButton("2. 강근육").interactable, "2번 의뢰는 처음에 잠겨 있어야 한다");
 
             // ---------- 1번 의뢰 ----------
-            yield return AcceptAndInvestigate("5/5", "“팝하게”가 무슨 뜻인가요?");
+            yield return InvestigateBakery();
             Pick("빵"); Pick("주황"); Resize(12, 14); Move(0, 3);
             Pick("용 화덕 빵집"); Pick("빨강"); Move(0, 18);
             Pick("갓 구운 빵!"); Pick("초록"); Move(0, 22);
@@ -98,8 +98,7 @@ namespace MakeItPop.Tests
             Click("의뢰 수락");
             yield return WaitForScene(SceneFlow.Interview);
             Assert.IsTrue(HasText("단서 0/5"));
-            Click("작업 시작");
-            yield return WaitForScene(SceneFlow.Workshop);
+            yield return StartWorkFromNotebook();
 
             Pick("빵"); Resize(12, 14); // 파란색 금지 + 빵 30% = 2개 만족
             Check(); Check(); Check();
@@ -147,6 +146,149 @@ namespace MakeItPop.Tests
             // 마우스가 도구 위에 없으면 잠시 뒤 저절로 닫힌다.
             yield return new WaitForSecondsRealtime(0.6f);
             Assert.IsFalse(System.Array.Exists(popups, p => p.IsOpen));
+        }
+
+        // ---------- 그림으로 된 인터뷰 ----------
+
+        [UnityTest]
+        public IEnumerator IllustratedInterview_ClicksReachSpots_AndCluesAreRecordedOnce()
+        {
+            yield return OpenFirstInterview();
+            var dialogue = Object.FindAnyObjectByType<InterviewDialogue>(FindObjectsInactive.Include);
+
+            // 빈 곳은 대화를 열지 않는다. 겹치는 곳에서는 앞에 선 오븐자가 눌린다.
+            ClickScreen(960, 1040);
+            Assert.IsFalse(dialogue.IsOpen);
+            ClickScreen(940, 400);
+            Assert.IsTrue(dialogue.IsOpen);
+            Assert.IsTrue(HasText("오븐자"));
+            Assert.IsNull(GameObject.Find("clue_count"), "대화하는 동안 위쪽 버튼은 숨는다");
+            dialogue.Close();
+            Assert.IsNotNull(GameObject.Find("clue_count"));
+
+            ClickScreen(720, 150);
+            yield return FinishTalk(dialogue);
+            Assert.IsTrue(HasText("단서 1/5"));
+
+            // 같은 물건을 다시 조사하면 메달 없이 지나간다.
+            ClickScreen(720, 150);
+            for (int i = 0; i < 4; i++)
+            {
+                dialogue.Advance();
+                Assert.IsNull(Object.FindAnyObjectByType<InterviewCluePopup>(), "이미 찾은 단서는 다시 나오지 않아야 한다");
+            }
+            Assert.IsFalse(dialogue.IsOpen);
+            Assert.IsTrue(HasText("단서 1/5"));
+        }
+
+        [UnityTest]
+        public IEnumerator IllustratedInterview_ClueMedalWaitsForClick()
+        {
+            yield return OpenFirstInterview();
+            var dialogue = Object.FindAnyObjectByType<InterviewDialogue>(FindObjectsInactive.Include);
+            ClickScreen(720, 150);
+            for (int i = 0; i < 8; i++) dialogue.Advance();
+            Assert.IsTrue(dialogue.IsOpen, "메달이 떠 있는 동안에는 대화가 넘어가지 않아야 한다");
+            ClickObject("CloseArea");
+            Assert.IsFalse(dialogue.IsOpen);
+        }
+
+        [UnityTest]
+        public IEnumerator InterviewWithoutArt_UsesButtonView()
+        {
+            yield return OpenFirstInterview();
+            Assert.IsNull(Object.FindAnyObjectByType<GridLayoutGroup>(), "그림이 있는 의뢰에서는 버튼 화면이 꺼져 있어야 한다");
+
+            var config = GameSession.Get(null).Config;
+            Assert.IsNull(config.commissions[1].interviewScreen);
+            var session = GameSession.Get(null);
+            typeof(GameSession).GetProperty("CurrentCommission").SetValue(session, config.commissions[1]);
+            SceneFlow.GoToInterview();
+            yield return null;
+            yield return WaitForScene(SceneFlow.Interview);
+            Assert.IsNull(Object.FindAnyObjectByType<IllustratedInterview>());
+            Assert.IsTrue(HasText("단서 0/6"));
+        }
+
+        private static IEnumerator OpenFirstInterview()
+        {
+            SceneFlow.GoToLobby();
+            yield return WaitForScene(SceneFlow.Lobby);
+            Click("의뢰 수락");
+            yield return WaitForScene(SceneFlow.Interview);
+        }
+
+        /// <summary>빵집의 모든 곳을 조사해 단서 5개를 모은 뒤 수첩에서 작업을 시작한다.</summary>
+        private static IEnumerator InvestigateBakery()
+        {
+            Click("의뢰 수락");
+            yield return WaitForScene(SceneFlow.Interview);
+            var dialogue = Object.FindAnyObjectByType<InterviewDialogue>(FindObjectsInactive.Include);
+
+            var spots = new[]
+            {
+                new Vector2(360, 340), new Vector2(720, 150), new Vector2(1350, 300), new Vector2(1690, 250),
+                new Vector2(1690, 550), new Vector2(300, 800), new Vector2(1690, 800)
+            };
+            foreach (Vector2 spot in spots)
+            {
+                ClickScreen(spot.x, spot.y);
+                Assert.IsTrue(dialogue.IsOpen, $"{spot}에서 대화가 열려야 한다");
+                yield return FinishTalk(dialogue);
+            }
+
+            ClickScreen(940, 600);
+            SkipLines(dialogue);
+            Click("“팝하게”가 무슨 뜻인가요?");
+            SkipLines(dialogue);
+            Click("더 캐묻기");
+            SkipLines(dialogue);
+            Click("대화 마치기");
+            Assert.IsFalse(dialogue.IsOpen);
+
+            Assert.IsTrue(HasText("단서 5/5"));
+            yield return StartWorkFromNotebook();
+        }
+
+        private static IEnumerator StartWorkFromNotebook()
+        {
+            ClickObject("clue_count");
+            yield return null;
+            Click("작업 시작");
+            yield return WaitForScene(SceneFlow.Workshop);
+        }
+
+        private static IEnumerator FinishTalk(InterviewDialogue dialogue)
+        {
+            SkipLines(dialogue);
+            Assert.IsFalse(dialogue.IsOpen);
+            yield return null;
+        }
+
+        /// <summary>선택지가 나오거나 대화가 끝날 때까지 넘긴다. 단서 메달이 나오면 닫는다.</summary>
+        private static void SkipLines(InterviewDialogue dialogue)
+        {
+            for (int i = 0; i < 30 && dialogue.IsOpen && !dialogue.IsChoosing; i++)
+            {
+                dialogue.Advance();
+                var medal = Object.FindAnyObjectByType<InterviewCluePopup>();
+                if (medal != null) medal.Close();
+            }
+        }
+
+        /// <summary>1920x1080 기준 위치를 실제 마우스처럼 눌러, 맨 앞에 있는 것이 반응하게 한다.</summary>
+        private static void ClickScreen(float x, float y)
+        {
+            float scale = Mathf.Min(Screen.width / 1920f, Screen.height / 1080f);
+            var pointer = new PointerEventData(EventSystem.current)
+            {
+                position = new Vector2(Screen.width / 2f + (x - 960) * scale, Screen.height / 2f + (540 - y) * scale)
+            };
+            var results = new System.Collections.Generic.List<RaycastResult>();
+            EventSystem.current.RaycastAll(pointer, results);
+            Assert.Greater(results.Count, 0, $"({x}, {y})에 누를 것이 없습니다");
+            pointer.pointerCurrentRaycast = pointer.pointerPressRaycast = results[0];
+            ExecuteEvents.ExecuteHierarchy(results[0].gameObject, pointer, ExecuteEvents.pointerClickHandler);
         }
 
         // ---------- 진행 도우미 ----------
@@ -264,7 +406,7 @@ namespace MakeItPop.Tests
         private static bool HasText(string content)
         {
             foreach (Text text in Object.FindObjectsByType<Text>(FindObjectsInactive.Exclude))
-                if (text.text.Contains(content)) return true;
+                if (System.Text.RegularExpressions.Regex.Replace(text.text, "<.*?>", "").Contains(content)) return true;
             return false;
         }
 

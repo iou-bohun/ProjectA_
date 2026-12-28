@@ -41,6 +41,45 @@ namespace MakeItPop.EditorTools
             public float notch_y;
         }
 
+        /// <summary>인터뷰 화면에 놓는 그림 하나. rect는 화면 왼쪽 위 기준의 x, y, 너비, 높이.</summary>
+        [Serializable]
+        public class Placement
+        {
+            public string state;
+            public string id;
+            public string file;
+            public float[] rect;
+        }
+
+        [Serializable]
+        public class Hotspot
+        {
+            public string id;
+            public float[] rect;
+        }
+
+        [Serializable]
+        public class TextArea
+        {
+            public float[] rect;
+            public int size;
+        }
+
+        [Serializable]
+        public class TextAreas
+        {
+            public TextArea dialog, name_left, name_right, title, clue_count, clue_found;
+        }
+
+        [Serializable]
+        public class InterviewInfo
+        {
+            public List<Placement> placements;
+            public List<Hotspot> hotspots;
+            public TextAreas text_areas;
+        }
+
+        public InterviewInfo interview;
         public List<SpriteInfo> sprites;
         public List<LabelInfo> labels;
         public List<PopupInfo> popups;

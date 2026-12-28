@@ -142,6 +142,8 @@ namespace MakeItPop
         public List<PhraseOption> phrases = new List<PhraseOption>();
 
         [Header("인터뷰와 숨은 조건")]
+        [Tooltip("그림으로 된 인터뷰 화면. 비워 두면 버튼으로 된 기본 화면으로 진행된다")]
+        public InterviewScreenData interviewScreen;
         public List<InterviewEntry> interviewEntries = new List<InterviewEntry>();
         public List<DesignCondition> conditions = new List<DesignCondition>();
 

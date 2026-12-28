@@ -561,13 +561,18 @@ namespace MakeItPop.EditorTools
             RectTransform rect = Rect(file.Replace('/', '_'), parent);
             var size = new Vector2(info.size_1080p[0], info.size_1080p[1]);
             Centered(rect, new Vector2(info.anchored_from_center[0], info.anchored_from_center[1]), size);
-            if (info.pivot_normalized != null && info.pivot_normalized.Length == 2)
-            {
-                rect.pivot = new Vector2(info.pivot_normalized[0], info.pivot_normalized[1]);
-                rect.anchoredPosition += Vector2.Scale(rect.pivot - Vector2.one * 0.5f, size);
-            }
+            MovePivot(rect, info);
             Paint(rect, file);
             return rect;
+        }
+
+        /// <summary>그림의 자리는 그대로 두고 회전과 크기의 기준점만 배치표의 값으로 옮긴다.</summary>
+        private static void MovePivot(RectTransform rect, TempArtLayout.SpriteInfo info)
+        {
+            if (info.pivot_normalized == null || info.pivot_normalized.Length != 2) return;
+            var pivot = new Vector2(info.pivot_normalized[0], info.pivot_normalized[1]);
+            rect.anchoredPosition += Vector2.Scale(pivot - rect.pivot, rect.sizeDelta);
+            rect.pivot = pivot;
         }
 
         private static Button ArtButton(Transform parent, string file)
